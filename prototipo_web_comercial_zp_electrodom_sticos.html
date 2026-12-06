@@ -1,0 +1,3528 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comercial ZP Electrodomésticos | Catálogo Oficial y Temporadas - electrodomesticoszp.com</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            czp: {
+              blue: '#174378',
+              blueDark: '#0F2E54',
+              blueLight: '#23599B',
+              gold: '#EBBF36',
+              goldDark: '#D4A822',
+              goldLight: '#FDF6DF',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes pulse-ring {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      70% { transform: scale(1.25); opacity: 0; }
+      100% { transform: scale(0.95); opacity: 0; }
+    }
+    .wa-pulse::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: #25D366;
+      z-index: -1;
+      animation: pulse-ring 2s infinite;
+    }
+  </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 font-sans antialiased selection:bg-czp-gold selection:text-czp-blue">
+
+  <!-- ========================================================= -->
+  <!-- 1. BARRA SUPERIOR INFORMATIVA + CAMPAÑA ACTIVA            -->
+  <!-- ========================================================= -->
+  <div class="bg-czp-blueDark text-white text-xs py-2 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-5 gap-y-1">
+        <span class="inline-flex items-center gap-1.5 text-slate-200">
+          <svg class="w-3.5 h-3.5 text-czp-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span>Av. De La Prensa y Flavio Alfaro, Quito</span>
+        </span>
+        <a href="mailto:ventas@electrodomesticoszp.com" class="hidden md:inline-flex items-center gap-1.5 text-slate-200 hover:text-czp-gold transition">
+          <svg class="w-3.5 h-3.5 text-czp-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <span>ventas@electrodomesticoszp.com</span>
+        </a>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="#temporadas" id="topCampaignPill" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-czp-gold/20 border border-czp-gold/50 text-czp-gold font-bold hover:bg-czp-gold hover:text-czp-blue transition">
+          <span>🎂 Agosto: Mes Aniversario CZP</span>
+        </a>
+        <a href="https://wa.me/593990743642?text=Hola%20Comercial%20ZP,%20quisiera%20informaci%C3%B3n%20sobre%20sus%20electrodom%C3%A9sticos." target="_blank" class="inline-flex items-center gap-1.5 font-semibold text-emerald-300 hover:text-emerald-200">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          099 074 3642
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 2. HEADER PRINCIPAL CON LOGOTIPO OFICIAL, BUSCADOR Y ADMIN  -->
+  <!-- ========================================================= -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+      <div class="flex items-center justify-between gap-3 sm:gap-4">
+        
+        <!-- Logo Oficial CZP Vectorial (Exacto al del cliente) -->
+        <a href="#inicio" onclick="resetFilters()" class="flex items-center gap-2 shrink-0 group focus:outline-none">
+          <svg class="h-11 sm:h-14 w-auto transition-transform duration-200 group-hover:scale-[1.02]" viewBox="0 0 265 155" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Comercial ZP Electrodomésticos">
+            <!-- Techo y chimenea de casa en amarillo dorado #EBBF36 -->
+            <path d="M52 10L6 45H23L52 23L85 48H102L76 28V15H65V20L52 10Z" fill="#EBBF36"/>
+            <!-- Pared curva izquierda en amarillo dorado #EBBF36 -->
+            <path d="M26 45V90C26 112 41 130 60 138C45 123 39 104 41 84C43 63 58 47 78 44L52 25L26 45Z" fill="#EBBF36"/>
+            <!-- Ventana de 4 paneles blancos -->
+            <rect x="34" y="54" width="6" height="6" fill="#FFFFFF"/>
+            <rect x="42" y="54" width="6" height="6" fill="#FFFFFF"/>
+            <rect x="34" y="62" width="6" height="6" fill="#FFFFFF"/>
+            <rect x="42" y="62" width="6" height="6" fill="#FFFFFF"/>
+            <!-- Siglas CZP gruesas en azul marino #174378 -->
+            <text x="53" y="114" fill="#174378" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="78" letter-spacing="-3">CZP</text>
+            <!-- Subtítulo ELECTRODOMESTICOS en azul marino #174378 -->
+            <text x="33" y="143" fill="#174378" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="17.5" letter-spacing="1.4">ELECTRODOMESTICOS</text>
+          </svg>
+        </a>
+
+        <!-- Buscador en Tiempo Real (Desktop / Tablet) -->
+        <div class="hidden md:flex flex-1 max-w-lg relative">
+          <input 
+            type="text" 
+            id="searchInputDesktop"
+            oninput="handleSearch(this.value)"
+            placeholder="Buscar secadora, cocina, TV 55, lavadora LG, oferta aniversario..." 
+            class="w-full pl-11 pr-10 py-2.5 bg-slate-100 border border-slate-200 rounded-xl text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-czp-blue focus:ring-2 focus:ring-czp-blue/20 transition"
+          />
+          <svg class="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <button id="clearSearchDesktop" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-1">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <!-- Acciones: Botón + Agregar Producto (Admin) y Lista de Cotización -->
+        <div class="flex items-center gap-2 sm:gap-2.5">
+          <button onclick="openAdminModal()" class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2.5 rounded-xl bg-czp-blue hover:bg-czp-blueDark text-white font-bold text-xs sm:text-sm shadow-sm transition" title="Agregar nuevo electrodoméstico o promoción">
+            <svg class="w-4 h-4 text-czp-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+            <span>+ Agregar Producto</span>
+          </button>
+
+          <button onclick="toggleQuoteDrawer()" class="relative inline-flex items-center gap-2 px-3 sm:px-3.5 py-2.5 rounded-xl bg-czp-goldLight hover:bg-czp-gold/30 text-czp-blue font-bold text-xs sm:text-sm border border-czp-gold/60 transition">
+            <svg class="w-5 h-5 text-czp-blue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
+            <span class="hidden lg:inline">Mi Cotización</span>
+            <span id="quoteBadge" class="inline-flex items-center justify-center w-5 h-5 text-xs font-extrabold rounded-full bg-czp-blue text-white">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Buscador Móvil -->
+      <div class="mt-2.5 md:hidden relative">
+        <input 
+          type="text" 
+          id="searchInputMobile"
+          oninput="handleSearch(this.value)"
+          placeholder="Buscar secadora, producto, marca o temporada..." 
+          class="w-full pl-10 pr-9 py-2 bg-slate-100 border border-slate-200 rounded-xl text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-czp-blue transition"
+        />
+        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        <button id="clearSearchMobile" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-1">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Rápido de Categorías + Acceso Destacado a Temporadas y Ofertas -->
+    <nav class="bg-czp-blue text-white overflow-x-auto no-scrollbar">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-1 sm:gap-2 py-2 text-xs sm:text-sm font-medium whitespace-nowrap">
+        <a href="#temporadas" class="px-3 py-1.5 rounded-lg bg-czp-gold text-czp-blue font-black shadow-xs hover:bg-czp-goldDark transition inline-flex items-center gap-1.5 mr-1">
+          <span>🎉 Temporadas y Ofertas</span>
+        </a>
+        <button onclick="selectCategory('Todas')" data-cat-nav="Todas" class="cat-nav-btn px-3 py-1.5 rounded-lg bg-white/15 font-bold transition">Todas</button>
+        <button onclick="selectCategory('Cocinas')" data-cat-nav="Cocinas" class="cat-nav-btn px-3 py-1.5 rounded-lg hover:bg-white/10 transition">Cocinas</button>
+        <button onclick="selectCategory('Encimeras y Campanas')" data-cat-nav="Encimeras y Campanas" class="cat-nav-btn px-3 py-1.5 rounded-lg hover:bg-white/10 transition">Encimeras y Campanas</button>
+        <button onclick="selectCategory('Lavadoras')" data-cat-nav="Lavadoras" class="cat-nav-btn px-3 py-1.5 rounded-lg hover:bg-white/10 transition">Lavadoras</button>
+        <button onclick="selectCategory('Secadoras')" data-cat-nav="Secadoras" class="cat-nav-btn px-3 py-1.5 rounded-lg hover:bg-white/10 transition inline-flex items-center gap-1.5">
+          <span>Secadoras</span>
+          <span class="px-1.5 py-0.2 bg-czp-gold text-czp-blue text-[10px] font-black rounded uppercase">Nuevo</span>
+        </button>
+        <button onclick="selectCategory('Televisores')" data-cat-nav="Televisores" class="cat-nav-btn px-3 py-1.5 rounded-lg hover:bg-white/10 transition">Televisores</button>
+        <button onclick="selectCategory('Refrigeradoras y Congeladores')" data-cat-nav="Refrigeradoras y Congeladores" class="cat-nav-btn px-3 py-1.5 rounded-lg hover:bg-white/10 transition">Refrigeradoras y Congeladores</button>
+        <button onclick="selectCategory('Cafeteras y Licuadoras')" data-cat-nav="Cafeteras y Licuadoras" class="cat-nav-btn px-3 py-1.5 rounded-lg hover:bg-white/10 transition">Cafeteras y Licuadoras</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- 3. BANNER HERO COMERCIAL ZP                               -->
+  <!-- ========================================================= -->
+  <section id="inicio" class="relative overflow-hidden bg-gradient-to-br from-czp-blue via-czp-blueDark to-[#091D36] text-white">
+    <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-czp-gold/15 blur-3xl pointer-events-none"></div>
+    <div class="absolute left-1/3 bottom-0 w-72 h-72 rounded-full bg-czp-blueLight/20 blur-2xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9 sm:py-12 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <div class="lg:col-span-7 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-czp-gold text-xs font-bold tracking-wide uppercase">
+            <span class="w-2 h-2 rounded-full bg-czp-gold"></span>
+            Catálogo Digital Oficial • Quito, Ecuador
+          </div>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
+            Equipa tu hogar con <span class="text-czp-gold">tecnología, ofertas de temporada</span> y respaldo total.
+          </h1>
+          <p class="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Cocinas, lavadoras, secadoras a gas y 220V, televisores 4K, refrigeradoras y pequeños electrodomésticos. Aprovecha nuestras promociones especiales por festividades del Ecuador y nuestro <strong>Mes Aniversario en Agosto</strong>.
+          </p>
+          
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#temporadas" class="px-5 py-3.5 rounded-xl bg-czp-gold hover:bg-czp-goldDark text-czp-blue font-black text-sm sm:text-base shadow-lg shadow-czp-gold/20 transition transform hover:-translate-y-0.5 inline-flex items-center gap-2">
+              <span>🎂 Ver Ofertas de Temporada</span>
+            </a>
+            <a href="#catalogo" class="px-5 py-3.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-bold text-sm sm:text-base transition">
+              Explorar Catálogo Completo
+            </a>
+          </div>
+
+          <!-- Puntos de confianza -->
+          <div class="grid grid-cols-3 gap-3 pt-4 border-t border-white/15 text-xs sm:text-sm">
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-lg bg-czp-gold/20 text-czp-gold flex items-center justify-center shrink-0 font-bold">✓</div>
+              <span class="text-slate-200">Garantía de Fábrica</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-lg bg-czp-gold/20 text-czp-gold flex items-center justify-center shrink-0 font-bold">★</div>
+              <span class="text-slate-200">18 Marcas Oficiales</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-lg bg-czp-gold/20 text-czp-gold flex items-center justify-center shrink-0 font-bold">⚡</div>
+              <span class="text-slate-200">Cotización Directa</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Accesos rápidos visuales a las categorías -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 shadow-2xl">
+            <div class="flex items-center justify-between mb-3.5">
+              <span class="text-xs font-bold uppercase tracking-wider text-czp-gold">Explorar por Categoría</span>
+              <span class="text-xs text-slate-300" id="heroTotalProductsBadge">Catálogo activo</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 gap-2.5">
+              <button onclick="selectCategory('Cocinas'); scrollToCatalog()" class="text-left p-3 rounded-xl bg-white/10 hover:bg-czp-gold hover:text-czp-blue border border-white/10 transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-xl">🔥</span>
+                  <span class="text-[11px] opacity-75 font-bold" id="count-Cocinas"></span>
+                </div>
+                <div class="font-bold text-sm mt-1">Cocinas</div>
+                <div class="text-[11px] opacity-75">21", 24" y 30" Gas/Inox</div>
+              </button>
+
+              <button onclick="selectCategory('Lavadoras'); scrollToCatalog()" class="text-left p-3 rounded-xl bg-white/10 hover:bg-czp-gold hover:text-czp-blue border border-white/10 transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-xl">🫧</span>
+                  <span class="text-[11px] opacity-75 font-bold" id="count-Lavadoras"></span>
+                </div>
+                <div class="font-bold text-sm mt-1">Lavadoras</div>
+                <div class="text-[11px] opacity-75">18 kg a 22 kg Inverter</div>
+              </button>
+
+              <button onclick="selectCategory('Secadoras'); scrollToCatalog()" class="text-left p-3 rounded-xl bg-czp-gold/20 hover:bg-czp-gold hover:text-czp-blue border border-czp-gold/40 transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-xl">💨</span>
+                  <span class="text-[11px] font-extrabold text-czp-gold bg-czp-blueDark/60 px-1.5 rounded" id="count-Secadoras"></span>
+                </div>
+                <div class="font-bold text-sm mt-1">Secadoras</div>
+                <div class="text-[11px] opacity-85">A Gas y Eléctricas 220V</div>
+              </button>
+
+              <button onclick="selectCategory('Televisores'); scrollToCatalog()" class="text-left p-3 rounded-xl bg-white/10 hover:bg-czp-gold hover:text-czp-blue border border-white/10 transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-xl">📺</span>
+                  <span class="text-[11px] opacity-75 font-bold" id="count-Televisores"></span>
+                </div>
+                <div class="font-bold text-sm mt-1">Televisores</div>
+                <div class="text-[11px] opacity-75">32" hasta 75" 4K QLED</div>
+              </button>
+
+              <button onclick="selectCategory('Refrigeradoras y Congeladores'); scrollToCatalog()" class="text-left p-3 rounded-xl bg-white/10 hover:bg-czp-gold hover:text-czp-blue border border-white/10 transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-xl">❄️</span>
+                  <span class="text-[11px] opacity-75 font-bold" id="count-Refrigeradoras y Congeladores"></span>
+                </div>
+                <div class="font-bold text-sm mt-1">Refrigeración</div>
+                <div class="text-[11px] opacity-75">No Frost, Side by Side</div>
+              </button>
+
+              <button onclick="selectCategory('Encimeras y Campanas'); scrollToCatalog()" class="text-left p-3 rounded-xl bg-white/10 hover:bg-czp-gold hover:text-czp-blue border border-white/10 transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-xl">🍳</span>
+                  <span class="text-[11px] opacity-75 font-bold" id="count-Encimeras y Campanas"></span>
+                </div>
+                <div class="font-bold text-sm mt-1">Empotrables y Café</div>
+                <div class="text-[11px] opacity-75">Encimeras, Campanas, Oster</div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 4. NUEVA SECCIÓN: TEMPORADAS DE ECUADOR Y MES ANIVERSARIO -->
+  <!-- ========================================================= -->
+  <section id="temporadas" class="bg-gradient-to-b from-czp-goldLight/60 to-white border-b border-slate-200 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      
+      <!-- Cabecera de sección -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-czp-blue text-czp-gold text-xs font-extrabold uppercase tracking-wider mb-2">
+            <span>📅 Calendario Comercial Ecuador</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-black text-czp-blue">Temporadas Especiales y Mes Aniversario</h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1 max-w-2xl">
+            Selecciona una festividad o campaña del año para ver los electrodomésticos en oferta especial, combos de temporada y promociones de nuestro <strong>Mes Aniversario en Agosto</strong>.
+          </p>
+        </div>
+
+        <button onclick="openAdminModal()" class="self-start md:self-auto inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-czp-gold hover:bg-czp-goldDark text-czp-blue font-extrabold text-xs sm:text-sm shadow-xs transition">
+          <span>+ Crear Oferta de Temporada</span>
+        </button>
+      </div>
+
+      <!-- Pestañas / Tarjetas del Calendario Ecuatoriano -->
+      <div id="seasonsTabsContainer" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2.5">
+        <!-- Renderizado dinámicamente desde SEASONS_CONFIG -->
+      </div>
+
+      <!-- Banner Promocional Dinámico de la Temporada Seleccionada -->
+      <div id="seasonSpotlightBanner" class="rounded-2xl bg-czp-blue text-white p-6 sm:p-8 shadow-xl border border-czp-blueLight/40 relative overflow-hidden">
+        <!-- Contenido dinámico -->
+      </div>
+
+      <!-- Productos en Oferta para la Temporada Seleccionada -->
+      <div>
+        <div class="flex items-center justify-between mb-4">
+          <h3 id="seasonProductsHeading" class="text-base sm:text-lg font-extrabold text-slate-900">
+            Productos seleccionados para esta campaña
+          </h3>
+          <button onclick="filterCatalogBySelectedSeason()" class="text-xs sm:text-sm font-extrabold text-czp-blue hover:underline">
+            Ver solo esta temporada en el catálogo ↓
+          </button>
+        </div>
+
+        <div id="seasonProductsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Renderizado dinámicamente -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 5. MARCAS CON LAS QUE TRABAJA COMERCIAL ZP (FILTRO VIVO)  -->
+  <!-- ========================================================= -->
+  <section class="bg-white border-b border-slate-200 py-7">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-czp-blue bg-czp-gold/25 px-2.5 py-1 rounded-md">Respaldo y Garantía</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1.5">Marcas Oficiales Disponibles</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-500">Haz clic en cualquier marca para filtrar sus productos</p>
+      </div>
+
+      <div id="brandsContainer" class="grid grid-cols-3 sm:grid-cols-6 lg:grid-cols-9 gap-2">
+        <!-- Renderizado dinámicamente -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 6. CATÁLOGO INTERACTIVO DE PRODUCTOS                      -->
+  <!-- ========================================================= -->
+  <main id="catalogo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9">
+    
+    <!-- Barra de Control y Filtros -->
+    <div class="bg-white p-4 sm:p-5 rounded-2xl shadow-sm border border-slate-200 mb-6">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div>
+          <div class="flex items-center gap-2.5 flex-wrap">
+            <h2 class="text-xl sm:text-2xl font-extrabold text-czp-blue" id="catalogTitle">Catálogo Completo Comercial ZP</h2>
+            <span id="customProductsCounter" class="hidden px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold"></span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5" id="catalogSubtitle">Mostrando todos los equipos disponibles para cotización inmediata</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <!-- Selector de Categoría -->
+          <div class="flex items-center gap-1.5">
+            <label for="categorySelect" class="text-xs font-semibold text-slate-600">Categoría:</label>
+            <select id="categorySelect" onchange="selectCategory(this.value)" class="px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-semibold text-slate-800 focus:outline-none focus:border-czp-blue">
+              <option value="Todas">Todas las categorías</option>
+              <option value="Cocinas">Cocinas</option>
+              <option value="Encimeras y Campanas">Encimeras y Campanas</option>
+              <option value="Lavadoras">Lavadoras</option>
+              <option value="Secadoras">Secadoras</option>
+              <option value="Televisores">Televisores</option>
+              <option value="Refrigeradoras y Congeladores">Refrigeradoras y Congeladores</option>
+              <option value="Cafeteras y Licuadoras">Cafeteras y Licuadoras</option>
+            </select>
+          </div>
+
+          <!-- Selector de Marca -->
+          <div class="flex items-center gap-1.5">
+            <label for="brandSelect" class="text-xs font-semibold text-slate-600">Marca:</label>
+            <select id="brandSelect" onchange="selectBrand(this.value)" class="px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-semibold text-slate-800 focus:outline-none focus:border-czp-blue">
+              <option value="Todas">Todas las marcas</option>
+            </select>
+          </div>
+
+          <!-- Selector de Temporada en Catálogo -->
+          <div class="flex items-center gap-1.5">
+            <label for="seasonSelect" class="text-xs font-semibold text-slate-600">Temporada:</label>
+            <select id="seasonSelect" onchange="selectSeasonFilter(this.value)" class="px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-semibold text-slate-800 focus:outline-none focus:border-czp-blue">
+              <option value="Todas">Todas las temporadas</option>
+            </select>
+          </div>
+
+          <!-- Botón Agregar Producto rápido -->
+          <button onclick="openAdminModal()" class="px-3.5 py-2 rounded-xl bg-czp-gold hover:bg-czp-goldDark text-czp-blue text-xs font-extrabold transition">
+            + Nuevo Producto
+          </button>
+
+          <!-- Botón Restaurar catálogo base -->
+          <button id="restoreCatalogBtn" onclick="confirmRestoreCatalog()" class="hidden px-3 py-2 rounded-xl bg-slate-100 hover:bg-red-50 text-slate-600 hover:text-red-700 border border-slate-200 text-xs font-bold transition" title="Restaurar catálogo original">
+            ↺ Restaurar base
+          </button>
+
+          <!-- Botón Limpiar Filtros -->
+          <button id="resetFilterBtn" onclick="resetFilters()" class="hidden px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+            ✕ Limpiar filtros
+          </button>
+        </div>
+      </div>
+
+      <!-- Etiquetas de filtro activo -->
+      <div id="activeFiltersBar" class="hidden flex-wrap items-center gap-2 mt-4 pt-3 border-t border-slate-100">
+        <span class="text-xs text-slate-500 font-medium">Filtros activos:</span>
+        <div id="activeFilterPills" class="flex flex-wrap gap-2"></div>
+      </div>
+    </div>
+
+    <!-- Grilla de Productos -->
+    <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+      <!-- Renderizado por JavaScript -->
+    </div>
+
+    <!-- Estado vacío si no hay resultados -->
+    <div id="emptyState" class="hidden bg-white rounded-2xl border border-slate-200 p-12 text-center my-6">
+      <div class="text-4xl mb-3">🔍</div>
+      <h3 class="text-lg font-bold text-slate-800">No encontramos ese modelo con los filtros actuales</h3>
+      <p class="text-sm text-slate-500 max-w-md mx-auto mt-1 mb-5">
+        Puedes agregar este producto directamente usando el botón <strong>"+ Nuevo Producto"</strong> o consultarnos por WhatsApp para cotizarlo al instante.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <button onclick="resetFilters()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm transition">Ver todo el catálogo</button>
+        <button onclick="openAdminModal()" class="px-4 py-2.5 rounded-xl bg-czp-gold hover:bg-czp-goldDark text-czp-blue font-extrabold text-sm transition">+ Agregar este producto</button>
+        <a id="emptyWhatsAppBtn" href="https://wa.me/593990743642" target="_blank" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition">Consultar por WhatsApp</a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- 7. SECCIÓN UBICACIÓN, CONFIANZA Y GUÍA DE IMPLEMENTACIÓN  -->
+  <!-- ========================================================= -->
+  <section id="ubicacion" class="bg-white border-t border-slate-200 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        
+        <div class="lg:col-span-6 flex flex-col justify-between bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-czp-blue text-white text-xs font-bold uppercase tracking-wider mb-3">Visítanos en Quito</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-czp-blue">Comercial ZP Electrodomésticos</h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-2 leading-relaxed">
+              Ofrecemos electrodomésticos de alta calidad y eficiencia, respaldados por marcas reconocidas y años de experiencia en el mercado ecuatoriano. ¡Celebra con nosotros cada agosto nuestro <strong>Mes Aniversario</strong>!
+            </p>
+
+            <div class="space-y-4 mt-6">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-czp-gold/25 text-czp-blue flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-sm">Dirección del Local</h4>
+                  <p class="text-sm text-slate-600">Av. De La Prensa y Flavio Alfaro, Quito - Ecuador</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-sm">Ventas y Cotizaciones WhatsApp</h4>
+                  <p class="text-sm text-slate-600">099 074 3642 (+593 99 074 3642)</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-czp-blue/10 text-czp-blue flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-sm">Correo Electrónico</h4>
+                  <a href="mailto:ventas@electrodomesticoszp.com" class="text-sm text-czp-blue font-semibold hover:underline">ventas@electrodomesticoszp.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-slate-200 flex flex-wrap gap-3">
+            <a href="https://www.google.com/maps/search/?api=1&query=Av.+De+La+Prensa+y+Flavio+Alfaro+Quito" target="_blank" class="px-5 py-2.5 rounded-xl bg-czp-blue hover:bg-czp-blueDark text-white font-bold text-sm transition">
+              Abrir en Google Maps
+            </a>
+            <a href="https://wa.me/593990743642?text=Hola%20Comercial%20ZP,%20deseo%20visitar%20su%20local%20en%20la%20Av.%20De%20La%20Prensa%20y%20Flavio%20Alfaro." target="_blank" class="px-5 py-2.5 rounded-xl bg-czp-gold hover:bg-czp-goldDark text-czp-blue font-extrabold text-sm transition">
+              Agendar Visita
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 flex flex-col gap-5">
+          <div class="flex-1 bg-czp-blue rounded-2xl p-6 text-white relative overflow-hidden flex flex-col justify-between min-h-[240px]">
+            <svg class="absolute inset-0 w-full h-full opacity-15 pointer-events-none" viewBox="0 0 400 250" fill="none">
+              <path d="M0 130H400" stroke="#EBBF36" stroke-width="18"/>
+              <path d="M210 0V250" stroke="#FFFFFF" stroke-width="14"/>
+              <circle cx="210" cy="130" r="36" stroke="#EBBF36" stroke-width="4" stroke-dasharray="6 6"/>
+            </svg>
+            <div class="relative z-10 flex items-center justify-between">
+              <span class="px-3 py-1 rounded-lg bg-white/15 text-xs font-bold">Norte de Quito • Sector La Prensa</span>
+              <span class="text-czp-gold font-extrabold text-xs">Fácil acceso</span>
+            </div>
+            <div class="relative z-10 my-auto py-4">
+              <div class="inline-flex items-center gap-3 bg-white text-slate-900 px-4 py-3 rounded-2xl shadow-xl">
+                <div class="w-10 h-10 rounded-xl bg-czp-gold flex items-center justify-center text-czp-blue font-black text-lg">CZP</div>
+                <div>
+                  <div class="font-extrabold text-sm text-czp-blue">Intersección Av. De La Prensa</div>
+                  <div class="text-xs text-slate-500">y Calle Flavio Alfaro • Local Comercial ZP</div>
+                </div>
+              </div>
+            </div>
+            <div class="relative z-10 flex items-center justify-between text-xs text-slate-200 pt-2 border-t border-white/15">
+              <span>Atención personalizada y asesoría técnica</span>
+              <span class="font-bold text-czp-gold">Quito • Ecuador</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plan de Implementación Profesional para Comercial ZP -->
+      <div class="bg-slate-50 rounded-2xl p-6 sm:p-7 border border-slate-200 space-y-5">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-200 pb-4">
+          <div class="space-y-1">
+            <div class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-czp-blue">
+              <span class="w-2 h-2 rounded-full bg-czp-gold"></span>
+              Plan de Implementación • electrodomesticoszp.com
+            </div>
+            <h3 class="text-lg sm:text-xl font-black text-slate-900">Etapas para la Puesta en Marcha del Sitio Web</h3>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Hoja de ruta estructurada para llevar este catálogo interactivo a producción con autonomía para el equipo de Comercial ZP.
+            </p>
+          </div>
+          <span class="px-3.5 py-2 rounded-xl bg-czp-blue text-czp-gold font-extrabold text-xs shrink-0 self-start md:self-auto">
+            Dominio: electrodomesticoszp.com
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+          <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1.5">
+            <div class="font-black text-czp-blue uppercase tracking-wide">1. Validación y Contenido</div>
+            <p class="text-slate-600 leading-relaxed">
+              Revisión del prototipo con Comercial ZP, depuración de fichas técnicas, incorporación de fotografías reales del catálogo y ajuste de campañas (incluido Agosto Mes Aniversario).
+            </p>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1.5">
+            <div class="font-black text-czp-blue uppercase tracking-wide">2. Dominio y Hosting SSL</div>
+            <p class="text-slate-600 leading-relaxed">
+              Configuración de <strong>electrodomesticoszp.com</strong>, correo corporativo <strong>ventas@electrodomesticoszp.com</strong>, certificado de seguridad SSL y respaldo automático.
+            </p>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1.5">
+            <div class="font-black text-czp-blue uppercase tracking-wide">3. Catálogo y WhatsApp</div>
+            <p class="text-slate-600 leading-relaxed">
+              Montaje del catálogo administrable en modo vitrina con filtros por categoría y marca, banners de temporada y cotización directa al <strong>099 074 3642</strong>.
+            </p>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1.5">
+            <div class="font-black text-czp-blue uppercase tracking-wide">4. Capacitación y Lanzamiento</div>
+            <p class="text-slate-600 leading-relaxed">
+              Pruebas en equipos móviles y escritorio, optimización de carga y capacitación práctica al equipo para publicar nuevos productos y activar promociones estacionales.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 8. FOOTER                                                 -->
+  <!-- ========================================================= -->
+  <footer class="bg-czp-blueDark text-slate-300 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
+      <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-center sm:text-left">
+        <span class="px-2.5 py-1 rounded bg-czp-gold text-czp-blue font-black">CZP</span>
+        <span>© 2026 <strong>Comercial ZP Electrodomésticos</strong> (electrodomesticoszp.com). Todos los derechos reservados.</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5">
+        <span>Av. De La Prensa y Flavio Alfaro, Quito</span>
+        <span>•</span>
+        <a href="mailto:ventas@electrodomesticoszp.com" class="font-semibold text-czp-gold hover:underline">ventas@electrodomesticoszp.com</a>
+        <span>•</span>
+        <span>Facebook: <strong>comercialzp</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 1: FICHA TÉCNICA COMPLETA DEL PRODUCTO              -->
+  <!-- ========================================================= -->
+  <div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/70 backdrop-blur-sm">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="sticky top-0 bg-white px-6 py-4 border-b border-slate-100 flex items-center justify-between z-10">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span id="modalBrandBadge" class="px-2.5 py-1 rounded-lg bg-czp-blue text-white text-xs font-extrabold uppercase">MARCA</span>
+          <span id="modalCategoryBadge" class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 text-xs font-semibold">Categoría</span>
+          <span id="modalSeasonBadge" class="hidden px-2.5 py-1 rounded-lg bg-czp-gold text-czp-blue text-xs font-extrabold">Temporada</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <button id="modalEditBtn" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-czp-goldLight text-czp-blue text-xs font-bold transition" title="Editar este producto">
+            ✎ Editar
+          </button>
+          <button onclick="closeProductModal()" class="p-2 rounded-xl hover:bg-slate-100 text-slate-500 hover:text-slate-800 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="p-6 space-y-6">
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-6 items-center">
+          <div id="modalIllustration" class="sm:col-span-5 bg-slate-50 rounded-2xl p-5 flex items-center justify-center border border-slate-200/80 min-h-[190px] overflow-hidden">
+            <!-- Ilustración SVG o Foto subida -->
+          </div>
+          <div class="sm:col-span-7 space-y-3">
+            <h3 id="modalTitle" class="text-xl sm:text-2xl font-black text-slate-900 leading-tight">Nombre del Producto</h3>
+            <p id="modalModel" class="text-xs font-bold text-czp-blue bg-czp-goldLight inline-block px-2.5 py-1 rounded-md border border-czp-gold/40">Modelo</p>
+            <p id="modalSummary" class="text-sm text-slate-600 leading-relaxed">Descripción</p>
+          </div>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200/80 space-y-4">
+          <h4 class="font-extrabold text-sm uppercase tracking-wider text-czp-blue flex items-center gap-2">
+            <svg class="w-4 h-4 text-czp-goldDark" fill="currentColor" viewBox="0 0 20 20"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/><path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 4a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z" clip-rule="evenodd"/></svg>
+            Ficha Técnica y Características
+          </h4>
+          <ul id="modalSpecsList" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-slate-700"></ul>
+          <div class="pt-3 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="bg-white p-3 rounded-xl border border-slate-200">
+              <span class="text-slate-400 block font-semibold">Medidas / Capacidad / Energía</span>
+              <span id="modalDimensions" class="font-bold text-slate-800 mt-0.5 block">-</span>
+            </div>
+            <div class="bg-white p-3 rounded-xl border border-slate-200">
+              <span class="text-slate-400 block font-semibold">Garantía Oficial</span>
+              <span id="modalWarranty" class="font-bold text-emerald-700 mt-0.5 block">-</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-1">
+          <a id="modalWhatsappBtn" href="#" target="_blank" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm shadow-lg transition">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771z"/></svg>
+            Cotizar este producto por WhatsApp
+          </a>
+          <button id="modalAddQuoteBtn" class="px-5 py-3.5 rounded-xl bg-czp-gold hover:bg-czp-goldDark text-czp-blue font-extrabold text-sm transition">
+            + Agregar a mi lista
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 2: GESTOR PARA AGREGAR / EDITAR PRODUCTOS Y OFERTAS -->
+  <!-- ========================================================= -->
+  <div id="adminModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/75 backdrop-blur-sm">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="sticky top-0 bg-czp-blue text-white px-6 py-4 flex items-center justify-between z-10">
+        <div>
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-czp-gold">Panel de Catálogo y Ofertas Comercial ZP</span>
+          <h3 id="adminModalTitle" class="text-lg sm:text-xl font-black">Agregar Nuevo Electrodoméstico</h3>
+        </div>
+        <button onclick="closeAdminModal()" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="productForm" onsubmit="saveProductFromForm(event)" class="p-6 space-y-5">
+        <input type="hidden" id="editProductId" value="" />
+
+        <!-- Fila 1: Nombre y Modelo -->
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-4">
+          <div class="sm:col-span-7">
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">Nombre del Producto *</label>
+            <input type="text" id="prodName" required placeholder="Ej: Secadora Whirlpool a Gas 20 kg" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-czp-blue focus:ring-2 focus:ring-czp-blue/20" />
+          </div>
+          <div class="sm:col-span-5">
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">Código / Modelo *</label>
+            <input type="text" id="prodModel" required placeholder="Ej: 7MWGD1930JM • Gas" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-czp-blue focus:ring-2 focus:ring-czp-blue/20" />
+          </div>
+        </div>
+
+        <!-- Fila 2: Categoría, Marca y Destacado -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">Categoría *</label>
+            <select id="prodCategory" required class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-800 focus:outline-none focus:border-czp-blue">
+              <option value="Secadoras">Secadoras</option>
+              <option value="Cocinas">Cocinas</option>
+              <option value="Lavadoras">Lavadoras</option>
+              <option value="Televisores">Televisores</option>
+              <option value="Refrigeradoras y Congeladores">Refrigeradoras y Congeladores</option>
+              <option value="Encimeras y Campanas">Encimeras y Campanas</option>
+              <option value="Cafeteras y Licuadoras">Cafeteras y Licuadoras</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">Marca *</label>
+            <select id="prodBrandSelect" onchange="toggleCustomBrandInput(this.value)" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-800 focus:outline-none focus:border-czp-blue">
+              <!-- Se llena con BRANDS_LIST + Otra marca -->
+            </select>
+            <input type="text" id="prodCustomBrand" placeholder="Escribe la marca..." class="hidden mt-2 w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">Etiqueta Destacada *</label>
+            <input type="text" id="prodHighlight" required placeholder="Ej: 20 kg • Secado a Gas" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-czp-blue" />
+          </div>
+        </div>
+
+        <!-- Fila 2.5: Asignación de Temporada / Festividad / Mes Aniversario -->
+        <div class="bg-czp-goldLight/70 p-4 rounded-2xl border border-czp-gold/60 grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
+          <div class="sm:col-span-7">
+            <label class="block text-xs font-extrabold text-czp-blue mb-1">🎉 Temporada / Campaña Promocional (Opcional)</label>
+            <select id="prodSeason" class="w-full px-3 py-2.5 rounded-xl border border-czp-gold/80 bg-white text-xs sm:text-sm font-bold text-slate-800 focus:outline-none focus:border-czp-blue">
+              <option value="">Sin campaña específica (Catálogo regular)</option>
+              <option value="aniversario">🎂 Agosto — Mes Aniversario Comercial ZP</option>
+              <option value="san-valentin">💘 San Valentín / Día de los Novios</option>
+              <option value="carnaval-semana-santa">🎭 Carnaval & Semana Santa</option>
+              <option value="dia-trabajador">🛠️ Día del Trabajador (1 de Mayo)</option>
+              <option value="madre-padre">💐 Día de la Madre & Día del Padre</option>
+              <option value="black-friday">🏷️ Viernes Negro (Black Friday)</option>
+              <option value="navidad">🎄 Navidad & Fin de Año</option>
+            </select>
+          </div>
+          <div class="sm:col-span-5">
+            <label class="block text-xs font-extrabold text-czp-blue mb-1">Insignia de Oferta</label>
+            <input type="text" id="prodOfferBadge" placeholder="Ej: Oferta Aniversario ZP" class="w-full px-3 py-2.5 rounded-xl border border-czp-gold/80 bg-white text-xs sm:text-sm font-semibold text-slate-800 focus:outline-none focus:border-czp-blue" />
+          </div>
+        </div>
+
+        <!-- Fila 3: Imagen del producto (Subida local o URL) -->
+        <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+          <div class="flex items-center justify-between">
+            <label class="block text-xs font-extrabold text-czp-blue">Imagen del Producto (Opcional)</label>
+            <span class="text-[11px] text-slate-500">Si se deja vacío se asigna ilustración automática</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-center">
+            <div class="sm:col-span-6">
+              <label class="flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl bg-white hover:bg-czp-goldLight border border-dashed border-czp-blue/40 text-xs font-bold text-czp-blue cursor-pointer transition">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                <span>Subir foto desde PC / Celular</span>
+                <input type="file" id="prodImageFile" accept="image/*" onchange="handleImageUpload(event)" class="hidden" />
+              </label>
+            </div>
+            <div class="sm:col-span-6">
+              <input type="url" id="prodImageUrl" oninput="previewImageUrl(this.value)" placeholder="O pega aquí el enlace URL de la imagen..." class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-xs focus:outline-none focus:border-czp-blue" />
+            </div>
+          </div>
+          <div id="imagePreviewBox" class="hidden flex items-center justify-between bg-white p-2.5 rounded-xl border border-slate-200">
+            <div class="flex items-center gap-3">
+              <img id="imagePreviewImg" src="" alt="Vista previa" class="w-12 h-12 object-contain rounded-lg bg-slate-50 border border-slate-100" />
+              <span class="text-xs font-semibold text-emerald-700">✓ Imagen cargada lista para publicar</span>
+            </div>
+            <button type="button" onclick="clearUploadedImage()" class="text-xs font-bold text-red-600 hover:underline px-2">Quitar foto</button>
+          </div>
+        </div>
+
+        <!-- Fila 4: Descripción breve -->
+        <div>
+          <label class="block text-xs font-extrabold text-slate-700 mb-1">Descripción Comercial Breve *</label>
+          <textarea id="prodSummary" rows="2" required placeholder="Describe los beneficios principales del equipo (capacidad, ahorro energético, funciones clave)..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-czp-blue"></textarea>
+        </div>
+
+        <!-- Fila 5: Especificaciones Técnicas -->
+        <div>
+          <label class="block text-xs font-extrabold text-slate-700 mb-1">Especificaciones Técnicas (una por línea) *</label>
+          <textarea id="prodSpecs" rows="4" required placeholder="Capacidad de 20 kg (44 libras)&#10;Sistema de secado automático AutoDry&#10;Tambor revestido de alta durabilidad&#10;3 temperaturas de secado + prevención de arrugas" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:border-czp-blue"></textarea>
+        </div>
+
+        <!-- Fila 6: Medidas/Voltaje, Garantía y Checkbox Nuevo -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">Medidas / Capacidad / Voltaje *</label>
+            <input type="text" id="prodDimensions" required placeholder="Ej: Alto 109 × Ancho 74 × Prof. 71 cm • Gas / 110V" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:border-czp-blue" />
+          </div>
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">Garantía *</label>
+            <input type="text" id="prodWarranty" required placeholder="Ej: 1 año de garantía oficial de fábrica" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:border-czp-blue" />
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-slate-100">
+          <label class="inline-flex items-center gap-2 cursor-pointer">
+            <input type="checkbox" id="prodIsNew" checked class="w-4 h-4 rounded text-czp-blue focus:ring-czp-blue" />
+            <span class="text-xs font-bold text-slate-700">Mostrar insignia "NUEVO / DESTACADO" en la tarjeta</span>
+          </label>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-end gap-3 pt-2">
+          <button type="button" onclick="closeAdminModal()" class="px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">
+            Cancelar
+          </button>
+          <button type="submit" class="px-6 py-2.5 rounded-xl bg-czp-blue hover:bg-czp-blueDark text-white font-extrabold text-sm shadow-lg transition">
+            Guardar y Publicar en Catálogo
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- PANEL LATERAL (DRAWER) DE LISTA DE COTIZACIÓN             -->
+  <!-- ========================================================= -->
+  <div id="quoteDrawerOverlay" onclick="toggleQuoteDrawer()" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs"></div>
+  <aside id="quoteDrawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-white shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="p-5 bg-czp-blue text-white flex items-center justify-between">
+      <div>
+        <h3 class="font-extrabold text-lg">Mi Lista de Cotización</h3>
+        <p class="text-xs text-slate-200">Arma tu combo y envíalo en un solo mensaje</p>
+      </div>
+      <button onclick="toggleQuoteDrawer()" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div id="quoteListContainer" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+
+    <div class="p-5 border-t border-slate-200 bg-slate-50 space-y-3">
+      <div class="flex items-center justify-between text-xs text-slate-600">
+        <span>Total de artículos seleccionados:</span>
+        <span id="drawerTotalCount" class="font-extrabold text-sm text-czp-blue">0</span>
+      </div>
+      <a id="sendMultiQuoteBtn" href="#" target="_blank" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm shadow-md transition">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771z"/></svg>
+        Enviar Cotización por WhatsApp
+      </a>
+      <button onclick="clearQuoteList()" class="w-full py-2 text-xs font-semibold text-slate-500 hover:text-red-600 transition">
+        Vaciar lista
+      </button>
+    </div>
+  </aside>
+
+  <!-- ========================================================= -->
+  <!-- BOTÓN FLOTANTE DE WHATSAPP                                -->
+  <!-- ========================================================= -->
+  <a href="https://wa.me/593990743642?text=Hola%20Comercial%20ZP,%20vengo%20de%20su%20cat%C3%A1logo%20web%20y%20deseo%20cotizar%20una%20oferta%20de%20temporada." target="_blank" aria-label="Contactar por WhatsApp" class="fixed bottom-5 right-5 z-40 wa-pulse flex items-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold px-4 py-3.5 rounded-full shadow-xl transition transform hover:scale-105">
+    <svg class="w-6 h-6 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span class="hidden sm:inline text-sm">099 074 3642</span>
+  </a>
+
+  <!-- Toast de Notificación -->
+  <div id="toast" class="fixed bottom-20 right-5 z-50 hidden bg-czp-blueDark text-white text-xs font-bold px-4 py-3 rounded-xl shadow-xl border border-czp-gold/40">
+    Acción completada
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- JAVASCRIPT: CATÁLOGO, TEMPORADAS ECUADOR Y GESTOR ADMIN   -->
+  <!-- ========================================================= -->
+  <script>
+    const WHATSAPP_NUMBER = "593990743642";
+    const STORAGE_KEY = "czp_catalog_products_v3";
+    const ACTIVE_SEASON_KEY = "czp_featured_season_v1";
+
+    const BRANDS_LIST = [
+      "LG", "Samsung", "Whirlpool", "Indurama", "TCL", "Mabe",
+      "RCA", "Hamilton Beach", "Riviera", "Philips", "Innova", "Ecoline",
+      "Hyundai", "Unco", "Tramontina", "Electrolux", "Oster", "Continental"
+    ];
+
+    // Calendario Comercial de Ecuador + Mes Aniversario Agosto
+    const SEASONS_CONFIG = [
+      {
+        id: "aniversario",
+        icon: "🎂",
+        shortName: "Agosto Aniversario",
+        title: "Agosto — Mes Aniversario Comercial ZP",
+        monthLabel: "Todo el mes de Agosto",
+        badge: "EDICIÓN ANIVERSARIO CZP",
+        benefit: "Descuentos especiales de aniversario + Regalo sorpresa en combos de línea blanca + Entrega coordinada en Quito",
+        description: "Celebramos un año más equipando los hogares ecuatorianos. Durante todo agosto disfruta de precios especiales de aniversario en cocinas, lavadoras, secadoras, refrigeradoras y televisores."
+      },
+      {
+        id: "san-valentin",
+        icon: "💘",
+        shortName: "San Valentín",
+        title: "San Valentín / Día de los Novios",
+        monthLabel: "Febrero",
+        badge: "ESPECIAL PAREJAS Y HOGAR",
+        benefit: "Combos ideales para parejas recién casadas o departamentos nuevos + Cafeteras y licuadoras con precio especial",
+        description: "Celebra el amor equipando tu nuevo hogar juntos con paquetes especiales en cafeteras espresso, cocinas modernas y Smart TVs."
+      },
+      {
+        id: "carnaval-semana-santa",
+        icon: "🎭",
+        shortName: "Carnaval y S. Santa",
+        title: "Carnaval & Semana Santa",
+        monthLabel: "Febrero / Marzo / Abril",
+        badge: "TEMPORADA GASTRONOMÍA Y HOGAR",
+        benefit: "Promociones especiales en cocinas de 5 y 6 quemadores, refrigeradoras No Frost y congeladores",
+        description: "Prepara los mejores platos tradicionales en familia con nuestras cocinas con grill, hornos turbo y amplios congeladores."
+      },
+      {
+        id: "dia-trabajador",
+        icon: "🛠️",
+        shortName: "Día del Trabajador",
+        title: "Día del Trabajador (1 de Mayo)",
+        monthLabel: "Mayo",
+        badge: "HOMENAJE AL ESFUERZO",
+        benefit: "Facilidades de pago directo y planes diferidos en lavadoras, secadoras y televisores 4K",
+        description: "Premia tu esfuerzo diario ahorrando tiempo en casa con lavadoras inteligentes AI DD, secadoras a gas y televisores de gran formato."
+      },
+      {
+        id: "madre-padre",
+        icon: "💐",
+        shortName: "Madre y Padre",
+        title: "Día de la Madre & Día del Padre",
+        monthLabel: "Mayo & Junio",
+        badge: "EL REGALO PERFECTO",
+        benefit: "Obsequio directo por compras de línea blanca + Precios de regalo en Smart TVs QLED y cafeteras Oster",
+        description: "Sorprende a mamá y papá con lo mejor en tecnología para el hogar, desde lavadoras y secadoras automáticas hasta pantallas 4K UHD."
+      },
+      {
+        id: "black-friday",
+        icon: "🏷️",
+        shortName: "Viernes Negro",
+        title: "Viernes Negro (Black Friday Ecuador)",
+        monthLabel: "Noviembre",
+        badge: "PRECIOS DE LIQUIDACIÓN",
+        benefit: "Nuestros precios más bajos del año en todas las marcas oficiales hasta agotar stock",
+        description: "Aprovecha el fin de semana más esperado del año con descuentos directos en efectivo, transferencia y tarjetas de crédito."
+      },
+      {
+        id: "navidad",
+        icon: "🎄",
+        shortName: "Navidad y Fin de Año",
+        title: "Navidad & Fin de Año",
+        monthLabel: "Diciembre",
+        badge: "FESTIVIDADES DE DICIEMBRE",
+        benefit: "Combos navideños para renovar tu hogar antes de Año Nuevo + Entrega rápida en Quito",
+        description: "Despide el año renovando tu cocina, sala o lavandería con el respaldo y garantía de fábrica de Comercial ZP."
+      }
+    ];
+
+    // Catálogo Base Oficial (con productos reales del PDF + Secadoras + Asignaciones de Temporada)
+    const DEFAULT_PRODUCTS = [
+      // ================= SECADORAS =================
+      {
+        id: "sec-whi-gas20",
+        category: "Secadoras",
+        brand: "Whirlpool",
+        name: "Secadora Whirlpool a Gas 20 kg Carga Frontal",
+        model: "7MWGD1930JM • Sistema AutoDry",
+        visualType: "dryer",
+        visualColor: "#CBD5E1",
+        highlight: "20 kg • Secado a Gas + AutoDry",
+        isNew: true,
+        season: "aniversario",
+        offerBadge: "Aniversario ZP",
+        summary: "Secadora de alta capacidad de 20 kg (44 lb) con sensor inteligente AutoDry que detiene el ciclo automáticamente al detectar el nivel de sequedad.",
+        specs: [
+          "Capacidad extra grande de 20 kg (44 libras) a Gas",
+          "Sistema AutoDry™ evita el sobrecalentamiento y encogimiento",
+          "Ciclo Wrinkle Shield™ previene arrugas hasta por 90 minutos",
+          "3 niveles de temperatura y 12 ciclos de secado",
+          "Tambor revestido de polvo de alta durabilidad y filtro atrapapelusas"
+        ],
+        dimensions: "Alto 109 cm × Ancho 74 cm × Prof. 71 cm • Gas / 110V",
+        warranty: "1 año de garantía oficial Whirlpool"
+      },
+      {
+        id: "sec-lg-20kg",
+        category: "Secadoras",
+        brand: "LG",
+        name: "Secadora LG 20 kg Sensor Dry AI DD Eléctrica 220V",
+        model: "DF20WV2S6 • ThinQ Wi-Fi",
+        visualType: "dryer",
+        visualColor: "#F8FAFC",
+        highlight: "20 kg • Sensor Dry + Wi-Fi ThinQ",
+        isNew: true,
+        season: "dia-trabajador",
+        offerBadge: "Ahorro Tiempo",
+        summary: "Secadora automática LG de 20 kg con sensor de humedad Sensor Dry, emparejamiento inteligente Smart Pairing con lavadoras LG y tambor inoxidable.",
+        specs: [
+          "Capacidad de 20 kg (44 libras) carga frontal",
+          "Sensor Dry optimiza tiempo y temperatura según humedad de la ropa",
+          "Conectividad Wi-Fi LG ThinQ™ y Smart Pairing",
+          "Tambor de acero inoxidable NeveRust™ de larga vida",
+          "Operación silenciosa LoDecibel™ y diagnóstico inteligente"
+        ],
+        dimensions: "Alto 99 cm × Ancho 68.6 cm × Prof. 76.5 cm • 220V",
+        warranty: "10 años en el motor / 1 año en el producto"
+      },
+      {
+        id: "sec-sam-gas20",
+        category: "Secadoras",
+        brand: "Samsung",
+        name: "Secadora Samsung 20 kg a Gas Sensor Dry",
+        model: "DVG20R6360W • Blanca",
+        visualType: "dryer",
+        visualColor: "#F8FAFC",
+        highlight: "20 kg a Gas • Prevención de Arrugas",
+        isNew: true,
+        season: "madre-padre",
+        offerBadge: "Regalo Mamá",
+        summary: "Secadora Samsung a gas de 20 kg con sensor inteligente de humedad, 10 ciclos preestablecidos, luz interior en tambor y puerta reversible.",
+        specs: [
+          "Capacidad de 20 kg funcionamiento a Gas (GLP / GN)",
+          "Tecnología Sensor Dry ajusta automáticamente el tiempo",
+          "10 ciclos de secado + 4 niveles de temperatura",
+          "Función Wrinkle Prevent gira intermitentemente sin calor",
+          "Indicador de limpieza de filtro y luz interior LED"
+        ],
+        dimensions: "Alto 111.7 cm × Ancho 68.6 cm × Prof. 76.8 cm • Gas / 110V",
+        warranty: "1 año de garantía oficial Samsung"
+      },
+      {
+        id: "sec-elec-18kg",
+        category: "Secadoras",
+        brand: "Electrolux",
+        name: "Secadora Electrolux 18 kg Eléctrica 220V",
+        model: "EDE18 • Tambor Inox",
+        visualType: "dryer",
+        visualColor: "#94A3B8",
+        highlight: "18 kg • Programa Rápido 30 min",
+        isNew: true,
+        season: "black-friday",
+        offerBadge: "Viernes Negro",
+        summary: "Secadora frontal Electrolux con tambor de acero inoxidable, programa rápido de 30 minutos y función antiarrugas para facilitar el planchado.",
+        specs: [
+          "Capacidad de 18 kg ideal para cargas familiares y edredones",
+          "Programa Rápido 30 min para prendas urgentes",
+          "Tambor de acero inoxidable con giro bidireccional",
+          "Función Antiarrugas y sensor de secado inteligente"
+        ],
+        dimensions: "Alto 98 cm × Ancho 68 cm × Prof. 74 cm • 220V",
+        warranty: "1 año de garantía oficial Electrolux"
+      },
+
+      // ================= COCINAS =================
+      {
+        id: "coc-ind-galicia",
+        category: "Cocinas",
+        brand: "Indurama",
+        name: "Cocina a Gas Galicia 30\"",
+        model: "Cód. 30000788 • 30 Pulgadas",
+        visualType: "stove",
+        visualColor: "#CBD5E1",
+        highlight: "6 Quemadores + Plancha Asadora",
+        season: "aniversario",
+        offerBadge: "Top Aniversario",
+        summary: "Tablero de acero inoxidable, parrillas de hierro fundido, 1 quemador UltraFast, timer mecánico y horno con grill a gas.",
+        specs: [
+          "Tapa de vidrio templado y tablero acero inox",
+          "Parrillas de hierro fundido + Plancha asadora",
+          "1 Quemador UltraFast, 3 Rápidos, 2 Semi Rápidos",
+          "Encendido electrónico por pulsante (tablero y horno)",
+          "Horno con doble vidrio templado y luz interior",
+          "Sistema TermoPrecisión con seguridad corta gas"
+        ],
+        dimensions: "Alto 91 cm × Ancho 76 cm × Prof. 56.5 cm (47.58 kg)",
+        warranty: "1 año de garantía de fábrica"
+      },
+      {
+        id: "coc-ind-pamplona",
+        category: "Cocinas",
+        brand: "Indurama",
+        name: "Cocina a Gas Pamplona 30\"",
+        model: "Línea QuarzoHome • Croma",
+        visualType: "stove",
+        visualColor: "#CBD5E1",
+        highlight: "Parrillas Fundidas + Grill",
+        season: "carnaval-semana-santa",
+        offerBadge: "Especial Cocina",
+        summary: "Acabado color croma con quemadores sellados, encendido electrónico por pulsante, plancha asadora y válvula de seguridad.",
+        specs: [
+          "Línea QuarzoHome acabado color Croma",
+          "Tapa de vidrio templado y tablero acero inoxidable",
+          "Parrillas fundidas y quemadores sellados",
+          "Encendido electrónico en tablero y horno",
+          "Horno con luz interior, grill a gas y doble vidrio",
+          "Incluye plancha asadora"
+        ],
+        dimensions: "Alto 94 cm × Ancho 80 cm × Prof. 58 cm",
+        warranty: "1 año de garantía de fábrica"
+      },
+      {
+        id: "coc-ind-dublin",
+        category: "Cocinas",
+        brand: "Indurama",
+        name: "Cocina a Gas Dublín 30\"",
+        model: "Dublín 30\" • Línea Hogar",
+        visualType: "stove",
+        visualColor: "#CBD5E1",
+        highlight: "Quemadores Sellados + Grill a Gas",
+        summary: "Cocina de 30 pulgadas con encendido electrónico, parrillas resistentes y horno con luz interior y grill a gas.",
+        specs: [
+          "Tapa de vidrio templado y tablero resistente",
+          "Quemadores sellados de distribución uniforme de llama",
+          "Encendido electrónico por pulsante",
+          "Horno con doble vidrio, luz interior y grill a gas"
+        ],
+        dimensions: "30 Pulgadas • Uso doméstico a Gas",
+        warranty: "1 año de garantía de fábrica"
+      },
+      {
+        id: "coc-ind-monaco",
+        category: "Cocinas",
+        brand: "Indurama",
+        name: "Cocina Mónaco 30\" Panel Touch",
+        model: "Mónaco 30\" • Control Touch",
+        visualType: "stove",
+        visualColor: "#CBD5E1",
+        highlight: "Panel Control Touch + Dualflame",
+        season: "black-friday",
+        offerBadge: "Viernes Negro",
+        summary: "Cocina moderna de 5 quemadores UFO (Dualflame y UltraFast), panel digital touch programable y horno turbo.",
+        specs: [
+          "Panel Control Touch con bloqueo de seguridad",
+          "5 quemadores UFO: Dualflame, UltraFast, Rápido y 2 Semi Rápidos",
+          "Parrillas de hierro fundido (resisten hasta 70 kg)",
+          "Sistema turbo en horno para cocción homogénea",
+          "Tecnología ReallyClean y quemador CastFutura",
+          "Incluye plancha asadora"
+        ],
+        dimensions: "Alto 95 cm × Ancho 76 cm × Prof. 68 cm",
+        warranty: "1 año de garantía de fábrica"
+      },
+      {
+        id: "coc-ind-milan",
+        category: "Cocinas",
+        brand: "Indurama",
+        name: "Cocina a Gas Milán 24\"",
+        model: "Milán 24\" • Compacta",
+        visualType: "stove",
+        visualColor: "#CBD5E1",
+        highlight: "24\" Compacta • Encendido Electrónico",
+        summary: "Cocina de 24 pulgadas ideal para espacios funcionales, con tapa de vidrio templado y horno con luz interior.",
+        specs: [
+          "Formato compacto de 24 pulgadas con tapa de vidrio templado",
+          "Quemadores sellados de fácil limpieza",
+          "Encendido electrónico y termocontrol de horno",
+          "Horno con luz interior y puerta de vidrio"
+        ],
+        dimensions: "24 Pulgadas • Uso doméstico a Gas",
+        warranty: "1 año de garantía de fábrica"
+      },
+      {
+        id: "coc-ind-merida",
+        category: "Cocinas",
+        brand: "Indurama",
+        name: "Cocina a Gas Mérida 24\"",
+        model: "Mérida 24\" • Línea Clásica",
+        visualType: "stove",
+        visualColor: "#94A3B8",
+        highlight: "24\" Práctica • Horno con Grill",
+        summary: "Cocina de 24 pulgadas diseñada para uso diario confiable, con parrillas firmes y horno con grill.",
+        specs: [
+          "Ancho de 24 pulgadas adaptable a cocinas residenciales",
+          "Parrillas resistentes y quemadores de alto rendimiento",
+          "Horno con grill y visibilidad interior"
+        ],
+        dimensions: "24 Pulgadas • Uso doméstico a Gas",
+        warranty: "1 año de garantía de fábrica"
+      },
+      {
+        id: "coc-sam-nx52",
+        category: "Cocinas",
+        brand: "Samsung",
+        name: "Cocina Samsung Inox 30\" 5 Quemadores",
+        model: "NX52T7522LS/AP",
+        visualType: "stove",
+        visualColor: "#94A3B8",
+        highlight: "Horno 146L + Display Digital",
+        summary: "Acabado acero inoxidable con quemador Triple Power, display digital con timer, parrillas de hierro fundido y horno Easy Clean.",
+        specs: [
+          "1 Quemador Triple Power + 1 Rápido + 2 Semi-rápidos + 1 Auxiliar",
+          "Perillas frontales metálicas y display digital con timer",
+          "Horno amplio de 5.2 ft³ (146 Litros) con 5 posiciones",
+          "Esmalte liso Easy Clean para fácil limpieza",
+          "Grill a gas (6.8 kBTU) y válvula cortagas Termocontrol"
+        ],
+        dimensions: "Alto 90 cm × Ancho 77 cm × Prof. 61 cm",
+        warranty: "1 año de garantía Samsung"
+      },
+      {
+        id: "coc-eco-luciana",
+        category: "Cocinas",
+        brand: "Ecoline",
+        name: "Cocina Ecoline Luciana 21\" Negro Mate",
+        model: "Luciana 21\" • Negro Mate",
+        visualType: "stove",
+        visualColor: "#1E293B",
+        highlight: "21\" Doble Broil + Vidrio Panorámico",
+        season: "san-valentin",
+        offerBadge: "Combo Parejas",
+        summary: "Diseño moderno negro mate con 4 quemadores sellados, parrillas de fundición, encendido eléctrico y horno porcelanizado.",
+        specs: [
+          "Acabado color negro mate con vidrio tapa templado",
+          "4 quemadores sellados (3 medianos y 1 grande) + 2 parrillas fundición",
+          "Encendido eléctrico y termocontrol de temperatura",
+          "Horno porcelanizado con vidrio interior extraíble",
+          "Doble Broil (gratinador y descongelador) y grill en horno"
+        ],
+        dimensions: "Alto 91 cm × Ancho 55 cm × Prof. 58 cm",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "coc-eco-erika",
+        category: "Cocinas",
+        brand: "Ecoline",
+        name: "Cocina Ecoline Erika 21\"",
+        model: "Erika 21\" • 4 Quemadores",
+        visualType: "stove",
+        visualColor: "#CBD5E1",
+        highlight: "21\" Funcional • Horno con Grill",
+        summary: "Cocina compacta de 21 pulgadas con 4 quemadores, tapa de vidrio templado y horno con grill para el hogar.",
+        specs: [
+          "Formato de 21 pulgadas ideal para departamentos y hogares",
+          "4 quemadores con encendido práctico",
+          "Tapa de vidrio templado y horno con grill"
+        ],
+        dimensions: "21 Pulgadas • Uso doméstico a Gas",
+        warranty: "1 año de garantía"
+      },
+
+      // ================= ENCIMERAS Y CAMPANAS =================
+      {
+        id: "enc-rca-inox4",
+        category: "Encimeras y Campanas",
+        brand: "RCA",
+        name: "Encimera a Gas Acero Inoxidable 4 Quemadores",
+        model: "RCA Inox 4Q • Empotrable",
+        visualType: "cooktop",
+        visualColor: "#94A3B8",
+        highlight: "Acero Inoxidable + 4 Quemadores",
+        summary: "Encimera empotrable de acero inoxidable con 4 quemadores, perillas frontales y encendido práctico.",
+        specs: [
+          "Superficie de acero inoxidable resistente",
+          "4 quemadores para cocción cotidiana",
+          "Perillas ergonómicas y diseño empotrable"
+        ],
+        dimensions: "Empotrable 4 Quemadores • Gas",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "enc-rca-ind1",
+        category: "Encimeras y Campanas",
+        brand: "RCA",
+        name: "Encimera de Inducción 1 Zona Portátil",
+        model: "RCA Inducción 1 Zona",
+        visualType: "cooktop",
+        visualColor: "#0F172A",
+        highlight: "1 Zona Inducción • Panel Digital",
+        summary: "Cocina de inducción de 1 zona con control digital de potencia y temperatura, práctica para cualquier mesón.",
+        specs: [
+          "1 zona de inducción con calentamiento rápido",
+          "Panel digital con niveles regulables de potencia y tiempo",
+          "Superficie lisa de fácil limpieza y seguridad térmica"
+        ],
+        dimensions: "Portátil 1 Zona • Inducción",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "enc-rca-ind2",
+        category: "Encimeras y Campanas",
+        brand: "RCA",
+        name: "Encimera de Inducción 2 Zonas",
+        model: "RCA Inducción 2 Zonas",
+        visualType: "cooktop",
+        visualColor: "#0F172A",
+        highlight: "2 Zonas Inducción • Control Táctil",
+        summary: "Encimera de 2 zonas de inducción con controles independientes, temporizador y bloqueo de seguridad.",
+        specs: [
+          "2 zonas de inducción con control independiente",
+          "Panel táctil con temporizador y niveles de potencia",
+          "Superficie vitrocerámica de rápida limpieza"
+        ],
+        dimensions: "2 Zonas • Inducción",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "enc-rca-vitro4",
+        category: "Encimeras y Campanas",
+        brand: "RCA",
+        name: "Encimera a Gas Vitrocerámica 4 Quemadores",
+        model: "RCA Vitro 4Q • Empotrable",
+        visualType: "cooktop",
+        visualColor: "#0F172A",
+        highlight: "4 Quemadores + Vidrio Templado",
+        summary: "Encimera empotrable de 4 quemadores con cubierta de vidrio templado y parrillas resistentes.",
+        specs: [
+          "Cubierta de vidrio templado de estética moderna",
+          "4 quemadores para preparación diaria",
+          "Parrillas firmes y perillas de control"
+        ],
+        dimensions: "Empotrable 4 Quemadores • Gas",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "enc-rca-vitro5",
+        category: "Encimeras y Campanas",
+        brand: "RCA",
+        name: "Encimera a Gas Vitrocerámica 5 Quemadores",
+        model: "RCA Vitro 5Q • Triple Corona",
+        visualType: "cooktop",
+        visualColor: "#0F172A",
+        highlight: "Triple Corona Central + Corte Gas",
+        summary: "Encimera empotrable de vidrio templado negro con 5 quemadores, parrillas de hierro fundido y válvulas de seguridad.",
+        specs: [
+          "Cubierta de vidrio templado negro tipo vitrocerámica",
+          "1 quemador Triple Corona central + 1 rápido + 3 auxiliares",
+          "Parrillas robustas de hierro fundido",
+          "Encendido electrónico automático integrado en perillas",
+          "Válvulas de seguridad con corte automático de gas"
+        ],
+        dimensions: "86-90 cm × 51-52.5 cm (Empotre: 81.5 × 49 cm)",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "enc-rca-ind4",
+        category: "Encimeras y Campanas",
+        brand: "RCA",
+        name: "Encimera de Inducción 4 Zonas 220V",
+        model: "XFC6041-B3 • 7000W",
+        visualType: "cooktop",
+        visualColor: "#0F172A",
+        highlight: "7000W + Función Boost Táctil",
+        summary: "Encimera empotrable de vidrio vitrocerámico con controles digitales táctiles, 9 niveles de potencia y bloqueo para niños.",
+        specs: [
+          "4 zonas de inducción con potencia total hasta 7000 W",
+          "Controles digitales táctiles con 9 niveles y función Boost",
+          "Temporizador programable e indicador de calor residual",
+          "Sensor automático de recipiente y bloqueo de teclado",
+          "Voltaje de operación: 220V / 60Hz"
+        ],
+        dimensions: "59 × 52 × 6.5 cm (Empotre: 56 × 48.5 cm)",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "enc-rca-hibrida",
+        category: "Encimeras y Campanas",
+        brand: "RCA",
+        name: "Encimera Híbrida 2 Gas + 2 Inducción",
+        model: "RCA Híbrida Empotrable",
+        visualType: "cooktop",
+        visualColor: "#0F172A",
+        highlight: "Mixta Gas + Inducción 220V",
+        summary: "Lo mejor de dos mundos: 2 quemadores a gas con termocontrol y 2 zonas de inducción con función Boost y panel táctil.",
+        specs: [
+          "2 quemadores a gas con encendido electrónico y termocontrol",
+          "2 zonas de inducción con hasta 9 niveles de potencia y Boost",
+          "Superficie de vidrio vitrocerámico negro de fácil limpieza",
+          "Bloqueo de seguridad para niños y apagado automático",
+          "Voltaje: 220-240V / 60Hz (Potencia inducción 3500W)"
+        ],
+        dimensions: "Medidas de corte: aprox. 56 × 49 cm",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "camp-elec-90",
+        category: "Encimeras y Campanas",
+        brand: "Electrolux",
+        name: "Campana Extractora 90 cm 3 Velocidades",
+        model: "Campana 90 cm • 750 m³/h",
+        visualType: "hood",
+        visualColor: "#334155",
+        highlight: "Extracción 750 m³/h + Luz LED",
+        summary: "Campana extractora de pared o isla ideal para cocinas de hasta 90 cm, con filtros antigrasa metálicos lavables y luz LED.",
+        specs: [
+          "Flujo de aire potente de hasta 750 m³/h",
+          "3 velocidades de extracción + opción recirculación",
+          "Iluminación LED integrada de bajo consumo",
+          "Filtros antigrasa metálicos lavables + filtro de carbón",
+          "Voltaje: 110-127V / 60Hz"
+        ],
+        dimensions: "Aprox. 90 × 48 × 10 cm",
+        warranty: "1 año de garantía"
+      },
+
+      // ================= LAVADORAS =================
+      {
+        id: "lav-lg-wt19dv6",
+        category: "Lavadoras",
+        brand: "LG",
+        name: "Lavadora LG Direct Drive 19 kg AI DD",
+        model: "WT19DV6 • Carga Superior Silver",
+        visualType: "washer-top",
+        visualColor: "#CBD5E1",
+        highlight: "19 kg • AI DD + 10 Años Garantía Motor",
+        season: "aniversario",
+        offerBadge: "Aniversario ZP",
+        summary: "Lavadora inteligente que detecta el tipo de tela y peso con tecnología AI DD y 6 Motion Direct Drive, tina de acero inoxidable.",
+        specs: [
+          "Capacidad de 19 kg (42 libras) carga superior",
+          "Tecnología AI DD™ detecta peso y suavidad de telas",
+          "Sistema 6 Motion Direct Drive™ silencioso y eficiente",
+          "Tina 100% de acero inoxidable de larga duración",
+          "Ahorro óptimo de agua y energía eléctrica"
+        ],
+        dimensions: "Alto 101.8 cm × Ancho 63.2 cm × Prof. 67 cm (44.5 kg)",
+        warranty: "10 años en el motor / 3 años en el panel"
+      },
+      {
+        id: "lav-lg-wt19dvtm",
+        category: "Lavadoras",
+        brand: "LG",
+        name: "Lavadora LG Direct Drive 19 kg WT19DVTM",
+        model: "WT19DVTM • 19 kg",
+        visualType: "washer-top",
+        visualColor: "#CBD5E1",
+        highlight: "19 kg • Direct Drive + Tina Inox",
+        summary: "Lavadora automática LG de 19 kg con motor Direct Drive, tina de acero inoxidable y lavado eficiente.",
+        specs: [
+          "Capacidad de 19 kg carga superior",
+          "Motor Direct Drive silencioso y de alta durabilidad",
+          "Tina de acero inoxidable y múltiples programas de lavado"
+        ],
+        dimensions: "Capacidad 19 kg • Carga Superior",
+        warranty: "10 años en el motor / 1 año en el producto"
+      },
+      {
+        id: "lav-lg-wt19wvtw",
+        category: "Lavadoras",
+        brand: "LG",
+        name: "Lavadora LG Carga Superior 19 kg Blanca",
+        model: "WT19WVTW BL • 19 kg",
+        visualType: "washer-top",
+        visualColor: "#F8FAFC",
+        highlight: "19 kg Blanca • Lavado Eficiente",
+        summary: "Lavadora automática de 19 kg en acabado blanco con ciclos versátiles para el cuidado de la ropa del hogar.",
+        specs: [
+          "Capacidad de 19 kg en acabado blanco",
+          "Ciclos programables para distintos tipos de prenda",
+          "Sistema de lavado eficiente en agua y energía"
+        ],
+        dimensions: "Capacidad 19 kg • Blanca",
+        warranty: "10 años en el motor / 1 año en el producto"
+      },
+      {
+        id: "lav-lg-wm25",
+        category: "Lavadoras",
+        brand: "LG",
+        name: "Lavadora Carga Frontal LG 19 kg Blanca",
+        model: "WM25WV2S6W • Direct Drive",
+        visualType: "washer-front",
+        visualColor: "#F8FAFC",
+        highlight: "19 kg Carga Frontal • 6 Motion",
+        summary: "Lavadora automática de carga frontal con motor Inverter Direct Drive, tambor de acero inoxidable y máximo cuidado de prendas.",
+        specs: [
+          "Capacidad de 19 kg de carga frontal ergonómica",
+          "Motor Inverter Direct Drive™ de alto rendimiento",
+          "Tecnología 6 Motion para lavado profundo y delicado",
+          "Panel de control digital intuitivo",
+          "Tambor de acero inoxidable de alta resistencia"
+        ],
+        dimensions: "Alto 99 cm × Ancho 70 cm × Prof. 77 cm",
+        warranty: "10 años en el motor / 3 años en el panel"
+      },
+      {
+        id: "lav-lg-21kg",
+        category: "Lavadoras",
+        brand: "LG",
+        name: "Lavadora LG 21 kg Carga Superior ThinQ Wi-Fi",
+        model: "21 kg Blanca • TurboWash 39 min",
+        visualType: "washer-top",
+        visualColor: "#F8FAFC",
+        highlight: "21 kg • Wi-Fi ThinQ + TurboWash",
+        season: "dia-trabajador",
+        offerBadge: "1 de Mayo",
+        summary: "Gran capacidad de 21 kg con conectividad Wi-Fi LG ThinQ, lavado rápido en 39 minutos y reducción de desgaste de ropa.",
+        specs: [
+          "Capacidad extra grande de 21 kg con tapa amortiguada",
+          "Conectividad Wi-Fi LG ThinQ™ para control desde celular",
+          "Lavado rápido TurboWash™ en 39 minutos",
+          "Tecnología AI DD™ y TurboDrum™ con filtro atrapapelusas",
+          "Función Scent+ para mayor fragancia en prendas"
+        ],
+        dimensions: "Alto 99 cm × Ancho 70 cm × Prof. 77 cm",
+        warranty: "10 años en el motor / 3 años en el panel"
+      },
+      {
+        id: "lav-sam-wa21b",
+        category: "Lavadoras",
+        brand: "Samsung",
+        name: "Lavadora Samsung 21 kg Negra Digital Inverter",
+        model: "WA21CG6442BDAP • Negra",
+        visualType: "washer-top",
+        visualColor: "#334155",
+        highlight: "21 kg • 20 Años Garantía Motor",
+        season: "black-friday",
+        offerBadge: "Viernes Negro",
+        summary: "Elegante diseño negro con sistema de lavado Wobble, motor Digital Inverter silencioso y tambor de acero inoxidable.",
+        specs: [
+          "Capacidad de 21 kg carga superior color negro",
+          "Motor Digital Inverter con 20 años de garantía",
+          "Tecnología Wobble evita enredos y cuida las telas",
+          "Tambor de acero inoxidable y panel de control digital",
+          "Bajo consumo de agua y electricidad"
+        ],
+        dimensions: "Alto 109.3 cm × Ancho 63.7 cm × Prof. 70.0 cm (47 kg)",
+        warranty: "20 años en el motor / 2 años en el panel"
+      },
+      {
+        id: "lav-sam-wa21b-19",
+        category: "Lavadoras",
+        brand: "Samsung",
+        name: "Lavadora Samsung 19 kg Blanca Digital Inverter",
+        model: "WA21CG6442BWAP • 19 kg",
+        visualType: "washer-top",
+        visualColor: "#F8FAFC",
+        highlight: "19 kg Blanca • Digital Inverter",
+        summary: "Lavadora automática Samsung de 19 kg con motor Digital Inverter, tecnología Wobble y tambor resistente.",
+        specs: [
+          "Capacidad de 19 kg carga superior color blanco",
+          "Motor Digital Inverter de bajo consumo y ruido",
+          "Tecnología Wobble y tambor de acero inoxidable"
+        ],
+        dimensions: "Capacidad 19 kg • Blanca",
+        warranty: "20 años en el motor / 2 años en el panel"
+      },
+      {
+        id: "lav-ind-22kg",
+        category: "Lavadoras",
+        brand: "Indurama",
+        name: "Lavadora Automática Indurama 22 kg Croma",
+        model: "LRI-22DGR • 13 Programas",
+        visualType: "washer-top",
+        visualColor: "#94A3B8",
+        highlight: "22 kg Gran Capacidad • Pantalla LED",
+        season: "madre-padre",
+        offerBadge: "Especial Hogar",
+        summary: "Lavadora de carga superior de 22 kg con 13 programas especializados para ropa pesada, voluminosa y delicada.",
+        specs: [
+          "Capacidad de 22 kg ideal para edredones y cargas grandes",
+          "13 programas de lavado (Normal, Delicado, Pesado, Voluminoso)",
+          "Pantalla digital LED intuitiva",
+          "Diseño moderno color croma de alta eficiencia energética"
+        ],
+        dimensions: "Alto 110 cm × Ancho 68.6 cm × Prof. 73.5 cm (70 kg)",
+        warranty: "5 años en el motor / 1 año en el producto"
+      },
+      {
+        id: "lav-whi-18kg",
+        category: "Lavadoras",
+        brand: "Whirlpool",
+        name: "Lavadora Whirlpool 18 kg Blanca Power Wash",
+        model: "WH-WWG18CBHLA • 18 kg",
+        visualType: "washer-top",
+        visualColor: "#F8FAFC",
+        highlight: "18 kg • Sistema Power Wash",
+        summary: "Lavadora automática Whirlpool con sistema de lavado Power Wash, programas automáticos y estructura robusta de larga vida.",
+        specs: [
+          "Capacidad de 18 kg carga superior color blanco",
+          "Sistema de lavado profundo Power Wash",
+          "Programas automáticos para distintos tipos de prendas",
+          "Motor potente y confiable con 10 años de garantía"
+        ],
+        dimensions: "Alto 105 cm × Ancho 64 cm × Prof. 67 cm (41.5 kg)",
+        warranty: "10 años en el motor / 1 año en el producto"
+      },
+      {
+        id: "lav-whi-19kg",
+        category: "Lavadoras",
+        brand: "Whirlpool",
+        name: "Lavadora Automática Whirlpool 19 kg",
+        model: "Whirlpool Automática • 19 kg",
+        visualType: "washer-top",
+        visualColor: "#CBD5E1",
+        highlight: "19 kg • Lavado Automático",
+        summary: "Lavadora automática Whirlpool de 19 kg con ciclos prácticos, gran capacidad y respaldo de marca.",
+        specs: [
+          "Capacidad de 19 kg para cargas familiares",
+          "Programas automáticos de lavado, enjuague y centrifugado",
+          "Estructura resistente para uso continuo"
+        ],
+        dimensions: "Capacidad 19 kg • Automática",
+        warranty: "10 años en el motor / 1 año en el producto"
+      },
+
+      // ================= TELEVISORES =================
+      {
+        id: "tv-lg-50uhd",
+        category: "Televisores",
+        brand: "LG",
+        name: "Televisor LG 50\" 4K UHD AI Smart TV",
+        model: "LG UHD AI 50\" • webOS",
+        visualType: "tv",
+        visualSize: "50\"",
+        highlight: "4K UHD • webOS + AI Sound",
+        season: "san-valentin",
+        offerBadge: "Noche de Pelis",
+        summary: "Resolución 4K UHD (3840x2160) con procesador AI 4K, sistema webOS, comandos de voz, HDR10 y licencias oficiales.",
+        specs: [
+          "Pantalla LED de 50\" Resolución 4K UHD (3840 × 2160)",
+          "Sistema operativo webOS con comandos de voz",
+          "Procesador α AI 4K + Modos HDR10, HLG y Modo Juego",
+          "Sonido AI Sound 2.0 canales compatible con Dolby Audio",
+          "Apps: Netflix, YouTube, Disney+, Prime Video, Apple TV+"
+        ],
+        dimensions: "Pantalla 50 pulgadas • Wi-Fi y Bluetooth",
+        warranty: "1 año de garantía oficial LG"
+      },
+      {
+        id: "tv-lg-60uhd",
+        category: "Televisores",
+        brand: "LG",
+        name: "Televisor LG 60\" 4K UHD AI Smart TV",
+        model: "LG UHD AI 60\" • webOS",
+        visualType: "tv",
+        visualSize: "60\"",
+        highlight: "60\" 4K UHD • webOS + AI Sound",
+        summary: "Pantalla de 60 pulgadas 4K UHD con procesador inteligente, sistema webOS, HDR10 y sonido optimizado.",
+        specs: [
+          "Pantalla de 60\" Resolución 4K UHD",
+          "Sistema operativo webOS con acceso a apps de streaming",
+          "Procesador AI 4K con soporte HDR10 y sonido envolvente"
+        ],
+        dimensions: "Pantalla 60 pulgadas • Smart TV",
+        warranty: "1 año de garantía oficial LG"
+      },
+      {
+        id: "tv-lg-65uhd",
+        category: "Televisores",
+        brand: "LG",
+        name: "Televisor LG 65\" 4K UHD AI Smart TV",
+        model: "LG UHD AI 65\" • webOS",
+        visualType: "tv",
+        visualSize: "65\"",
+        highlight: "65\" 4K UHD • webOS + AI Sound",
+        season: "aniversario",
+        offerBadge: "Aniversario ZP",
+        summary: "Pantalla de 65 pulgadas 4K UHD con procesador AI, sistema webOS, HDR10 y diseño estilizado para sala familiar.",
+        specs: [
+          "Pantalla LED de 65\" Resolución 4K UHD (3840 × 2160)",
+          "Sistema operativo webOS con comandos de voz",
+          "Procesador AI 4K + Modos HDR10 y sonido optimizado",
+          "Conectividad Wi-Fi, Bluetooth, HDMI y USB"
+        ],
+        dimensions: "Pantalla 65 pulgadas • Diseño Ultra Slim",
+        warranty: "1 año de garantía oficial LG"
+      },
+      {
+        id: "tv-sam-32hd",
+        category: "Televisores",
+        brand: "Samsung",
+        name: "Televisor Samsung 32\" HD Smart TV",
+        model: "Samsung 32\" • HD Smart TV",
+        visualType: "tv",
+        visualSize: "32\" HD",
+        highlight: "32\" HD • Smart Hub",
+        summary: "Televisor Samsung de 32 pulgadas HD ideal para dormitorios o espacios compactos con acceso a aplicaciones.",
+        specs: [
+          "Pantalla de 32\" Resolución HD",
+          "Plataforma Smart TV con acceso a aplicaciones",
+          "Conectividad HDMI, USB y Wi-Fi"
+        ],
+        dimensions: "Pantalla 32 pulgadas • HD",
+        warranty: "1 año de garantía oficial Samsung"
+      },
+      {
+        id: "tv-sam-43crystal",
+        category: "Televisores",
+        brand: "Samsung",
+        name: "Televisor Samsung 43\" Crystal UHD 4K",
+        model: "Samsung Crystal UHD 43\" • 4K",
+        visualType: "tv",
+        visualSize: "43\" 4K",
+        highlight: "43\" Crystal UHD 4K • Tizen OS",
+        summary: "Televisor de 43 pulgadas Crystal UHD 4K con colores vivos, diseño estilizado y funciones Smart TV.",
+        specs: [
+          "Pantalla de 43\" Resolución 4K UHD",
+          "Procesador Crystal 4K con soporte HDR",
+          "Sistema Tizen OS con Wi-Fi, Bluetooth, HDMI y USB"
+        ],
+        dimensions: "Pantalla 43 pulgadas • 4K UHD",
+        warranty: "1 año de garantía oficial Samsung"
+      },
+      {
+        id: "tv-sam-50qled",
+        category: "Televisores",
+        brand: "Samsung",
+        name: "Televisor Samsung 55\" Crystal UHD 4K",
+        model: "Samsung Crystal UHD 55\" • AirSlim",
+        visualType: "tv",
+        visualSize: "55\" 4K",
+        highlight: "55\" Crystal UHD 4K • Tizen OS",
+        season: "navidad",
+        offerBadge: "Especial Navidad",
+        summary: "Televisor Samsung de 55 pulgadas Crystal UHD 4K con perfil AirSlim, colores vibrantes y Smart Hub.",
+        specs: [
+          "Pantalla de 55\" Resolución 4K UHD",
+          "Procesador Crystal 4K con soporte HDR",
+          "Sistema Tizen OS con Wi-Fi, Bluetooth, HDMI y USB"
+        ],
+        dimensions: "Pantalla 55 pulgadas • AirSlim",
+        warranty: "1 año de garantía oficial Samsung"
+      },
+      {
+        id: "tv-tcl-32qled",
+        category: "Televisores",
+        brand: "TCL",
+        name: "Televisor TCL 32\" QLED Google TV",
+        model: "TCL 32\" • QLED Google TV",
+        visualType: "tv",
+        visualSize: "32\" QLED",
+        highlight: "32\" QLED + Google TV",
+        summary: "Televisor compacto de 32 pulgadas con tecnología QLED y Google TV para entretenimiento versátil.",
+        specs: [
+          "Pantalla de 32\" con tecnología QLED",
+          "Sistema Google TV con control por voz",
+          "Conectividad Wi-Fi, Bluetooth, HDMI y USB"
+        ],
+        dimensions: "Pantalla 32 pulgadas • QLED",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-tcl-43qled",
+        category: "Televisores",
+        brand: "TCL",
+        name: "Televisor TCL 43\" QLED Google TV",
+        model: "TCL 43\" • QLED Google TV",
+        visualType: "tv",
+        visualSize: "43\" QLED",
+        highlight: "43\" QLED + Google TV",
+        summary: "Televisor TCL de 43 pulgadas con panel QLED y Google TV para entretenimiento versátil en casa.",
+        specs: [
+          "Pantalla de 43\" con tecnología QLED",
+          "Sistema Google TV con control por voz y apps oficiales",
+          "Conectividad Wi-Fi, Bluetooth, HDMI y USB"
+        ],
+        dimensions: "Pantalla 43 pulgadas • Diseño delgado",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-tcl-43v6c",
+        category: "Televisores",
+        brand: "TCL",
+        name: "Televisor TCL 43\" V6C 4K Google TV",
+        model: "TCL V6C 43\" • 4K Google TV",
+        visualType: "tv",
+        visualSize: "43\" 4K",
+        highlight: "43\" V6C 4K + Google TV",
+        summary: "Modelo V6C de 43 pulgadas con resolución 4K, Google TV y sonido nítido para el hogar.",
+        specs: [
+          "Pantalla de 43\" V6C Resolución 4K UHD",
+          "Sistema Google TV con aplicaciones oficiales",
+          "Puertos HDMI, USB y conectividad inalámbrica"
+        ],
+        dimensions: "Pantalla 43 pulgadas • Serie V6C 4K",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-tcl-50v6c",
+        category: "Televisores",
+        brand: "TCL",
+        name: "Televisor TCL 50\" V6C 4K Google TV",
+        model: "TCL V6C 50\" • 4K Google TV",
+        visualType: "tv",
+        visualSize: "50\" 4K",
+        highlight: "50\" V6C 4K + Google TV",
+        summary: "Televisor TCL V6C de 50 pulgadas 4K con Google TV y diseño moderno.",
+        specs: [
+          "Pantalla de 50\" V6C Resolución 4K UHD",
+          "Google TV con asistente de voz y apps integradas",
+          "Entradas HDMI, USB, Wi-Fi y Bluetooth"
+        ],
+        dimensions: "Pantalla 50 pulgadas • Serie V6C 4K",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-tcl-55p6k",
+        category: "Televisores",
+        brand: "TCL",
+        name: "Televisor TCL 55\" P6K 4K Smart TV",
+        model: "TCL P6K 55\" • 4K UHD",
+        visualType: "tv",
+        visualSize: "55\" 4K",
+        highlight: "55\" P6K 4K + HDR",
+        summary: "Pantalla de 55 pulgadas serie P6K con resolución 4K, HDR y funciones Smart TV.",
+        specs: [
+          "Pantalla de 55\" P6K Resolución 4K UHD",
+          "Soporte HDR para mayor contraste y detalle",
+          "Conectividad Wi-Fi, Bluetooth, HDMI y USB"
+        ],
+        dimensions: "Pantalla 55 pulgadas • Serie P6K 4K",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-tcl-65p",
+        category: "Televisores",
+        brand: "TCL",
+        name: "Televisor TCL 65\" Serie P 4K Smart TV",
+        model: "TCL Serie P 65\" • 4K UHD",
+        visualType: "tv",
+        visualSize: "65\" 4K",
+        highlight: "65\" Serie P 4K Gran Formato",
+        summary: "Gran formato de 65 pulgadas Serie P con resolución 4K para disfrutar cine y deportes en casa.",
+        specs: [
+          "Pantalla de 65\" Serie P Resolución 4K UHD",
+          "Imagen de gran formato con soporte HDR",
+          "Conectividad Smart TV, HDMI, USB y Wi-Fi"
+        ],
+        dimensions: "Pantalla 65 pulgadas • Serie P 4K",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-hyu-43gtv",
+        category: "Televisores",
+        brand: "Hyundai",
+        name: "Televisor Hyundai 43\" Google TV",
+        model: "Hyundai 43\" • Google TV",
+        visualType: "tv",
+        visualSize: "43\" GTV",
+        highlight: "43\" Google TV • Full HD / UHD",
+        summary: "Televisor Hyundai de 43 pulgadas con Google TV, acceso directo a plataformas y conectividad completa.",
+        specs: [
+          "Pantalla de 43\" con sistema Google TV",
+          "Acceso a aplicaciones de streaming y comandos de voz",
+          "Puertos HDMI, USB y conexión Wi-Fi"
+        ],
+        dimensions: "Pantalla 43 pulgadas • Google TV",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-riv-32led",
+        category: "Televisores",
+        brand: "Riviera",
+        name: "Televisor Riviera 32\" LED Smart TV",
+        model: "Riviera 32\" • LED",
+        visualType: "tv",
+        visualSize: "32\" LED",
+        highlight: "32\" LED • Smart TV",
+        summary: "Televisor Riviera LED de 32 pulgadas de tamaño práctico y conectividad multimedia.",
+        specs: [
+          "Pantalla LED de 32\"",
+          "Entradas HDMI, USB y conexión inalámbrica",
+          "Ideal para habitaciones o espacios secundarios"
+        ],
+        dimensions: "Pantalla 32 pulgadas • LED",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-riv-43qled",
+        category: "Televisores",
+        brand: "Riviera",
+        name: "Televisor Riviera 43\" QLED Google TV",
+        model: "Riviera 43\" • QLED Google TV",
+        visualType: "tv",
+        visualSize: "43\" QLED",
+        highlight: "43\" QLED + Google TV",
+        summary: "Televisor Riviera de 43 pulgadas con panel QLED y plataforma Google TV.",
+        specs: [
+          "Pantalla de 43\" con tecnología QLED",
+          "Sistema Google TV con aplicaciones y voz",
+          "Conectividad HDMI, USB, Wi-Fi y Bluetooth"
+        ],
+        dimensions: "Pantalla 43 pulgadas • QLED Google TV",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-riv-50qled",
+        category: "Televisores",
+        brand: "Riviera",
+        name: "Televisor Riviera 50\" QLED Google TV",
+        model: "Riviera 50\" • QLED Google TV",
+        visualType: "tv",
+        visualSize: "50\" QLED",
+        highlight: "50\" QLED + Google TV",
+        summary: "Pantalla Riviera de 50 pulgadas QLED con sistema Google TV y colores vibrantes.",
+        specs: [
+          "Pantalla de 50\" con tecnología QLED",
+          "Plataforma Google TV intuitiva",
+          "Entradas HDMI, USB y conectividad inalámbrica"
+        ],
+        dimensions: "Pantalla 50 pulgadas • QLED Google TV",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-riv-55qled",
+        category: "Televisores",
+        brand: "Riviera",
+        name: "Televisor Riviera 55\" QLED Google TV",
+        model: "Riviera 55\" • QLED Google TV",
+        visualType: "tv",
+        visualSize: "55\" QLED",
+        highlight: "55\" QLED + Google TV",
+        summary: "Televisor Riviera de 55 pulgadas QLED con Google TV para sala familiar.",
+        specs: [
+          "Pantalla de 55\" con tecnología QLED",
+          "Google TV con acceso a plataformas digitales",
+          "Conectividad HDMI, USB, Wi-Fi y Bluetooth"
+        ],
+        dimensions: "Pantalla 55 pulgadas • QLED Google TV",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-rca-32gtv",
+        category: "Televisores",
+        brand: "RCA",
+        name: "Televisor RCA 32\" LED Google TV",
+        model: "RCA 32\" • LED Google TV",
+        visualType: "tv",
+        visualSize: "32\" RCA",
+        highlight: "32\" LED + Google TV",
+        summary: "Televisor RCA LED de 32 pulgadas con sistema Google TV y múltiples conexiones.",
+        specs: [
+          "Pantalla LED de 32\" con sistema Google TV",
+          "Acceso a aplicaciones y búsqueda por voz",
+          "Puertos HDMI, USB y Wi-Fi"
+        ],
+        dimensions: "Pantalla 32 pulgadas • LED Google TV",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-rca-40gtv",
+        category: "Televisores",
+        brand: "RCA",
+        name: "Televisor RCA 40\" LED Google TV",
+        model: "RCA 40\" • LED Google TV",
+        visualType: "tv",
+        visualSize: "40\" RCA",
+        highlight: "40\" LED + Google TV",
+        summary: "Televisor RCA LED de 40 pulgadas con Google TV para hogar y oficina.",
+        specs: [
+          "Pantalla LED de 40\" con Google TV",
+          "Reproducción multimedia y aplicaciones integradas",
+          "Entradas HDMI, USB y conexión Wi-Fi"
+        ],
+        dimensions: "Pantalla 40 pulgadas • LED Google TV",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-rca-50gtv",
+        category: "Televisores",
+        brand: "RCA",
+        name: "Televisor RCA 50\" LED Google TV",
+        model: "RCA 50\" • LED Google TV",
+        visualType: "tv",
+        visualSize: "50\" RCA",
+        highlight: "50\" LED + Google TV",
+        summary: "Televisor RCA de 50 pulgadas con Google TV y gran amplitud de pantalla.",
+        specs: [
+          "Pantalla LED de 50\" con sistema Google TV",
+          "Navegación fluida entre aplicaciones y canales",
+          "Conectividad HDMI, USB, Wi-Fi y Bluetooth"
+        ],
+        dimensions: "Pantalla 50 pulgadas • LED Google TV",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-rca-75gtv",
+        category: "Televisores",
+        brand: "RCA",
+        name: "Televisor RCA 75\" LED Google TV",
+        model: "RCA 75\" • LED Google TV",
+        visualType: "tv",
+        visualSize: "75\" RCA",
+        highlight: "75\" Gigante • Google TV",
+        summary: "Televisor RCA de 75 pulgadas con Google TV para experiencia de cine en casa.",
+        specs: [
+          "Pantalla LED gigante de 75\" con Google TV",
+          "Ideal para salas amplias y reuniones familiares",
+          "Múltiples puertos HDMI, USB y conexión inalámbrica"
+        ],
+        dimensions: "Pantalla 75 pulgadas • LED Google TV",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "tv-phi-40gtv",
+        category: "Televisores",
+        brand: "Philips",
+        name: "Televisor Philips 40\" 4K Google TV",
+        model: "Philips 40\" • 4K Google TV",
+        visualType: "tv",
+        visualSize: "40\" 4K",
+        highlight: "40\" 4K + Google TV",
+        summary: "Televisor Philips de 40 pulgadas 4K con plataforma Google TV y sonido nítido.",
+        specs: [
+          "Pantalla de 40\" Resolución 4K UHD",
+          "Sistema Google TV con aplicaciones y control práctico",
+          "Conectividad Wi-Fi, Bluetooth, HDMI y USB"
+        ],
+        dimensions: "Pantalla 40 pulgadas • 4K Google TV",
+        warranty: "2 años de garantía oficial Philips"
+      },
+      {
+        id: "tv-phi-43gtv",
+        category: "Televisores",
+        brand: "Philips",
+        name: "Televisor Philips 43\" 4K Google TV",
+        model: "Philips 43\" • 4K Google TV",
+        visualType: "tv",
+        visualSize: "43\" 4K",
+        highlight: "43\" 4K + Google TV",
+        summary: "Televisor Philips de 43 pulgadas 4K con Google TV y gran calidad de imagen.",
+        specs: [
+          "Pantalla de 43\" Resolución 4K UHD",
+          "Plataforma Google TV con acceso a streaming",
+          "Entradas HDMI, USB, Wi-Fi y Bluetooth"
+        ],
+        dimensions: "Pantalla 43 pulgadas • 4K Google TV",
+        warranty: "2 años de garantía oficial Philips"
+      },
+      {
+        id: "tv-phi-50ambi",
+        category: "Televisores",
+        brand: "Philips",
+        name: "Televisor Philips 50\" Ambilight 4K Google TV",
+        model: "Philips 50\" • Android 14 + Dolby Atmos",
+        visualType: "tv",
+        visualSize: "50\" 4K",
+        highlight: "Ambilight + Dolby Vision y Atmos",
+        season: "black-friday",
+        offerBadge: "Viernes Negro",
+        summary: "Tecnología exclusiva Ambilight de luces envolventes, imagen 4K con Dolby Vision, sonido Dolby Atmos y Android 14.",
+        specs: [
+          "Pantalla LED 50\" 4K UHD con tecnología Ambilight TV",
+          "Mejora Pixel Precise Ultra HD, HDR10+ y Dolby Vision",
+          "Sonido cinematográfico Dolby Atmos (20W)",
+          "Smart TV Android 14 + Google TV con control por voz",
+          "Wi-Fi Dual Band, Bluetooth 5.1, 3 HDMI (ARC) y 2 USB"
+        ],
+        dimensions: "Pantalla 50 pulgadas • Ambilight",
+        warranty: "2 años de garantía oficial Philips"
+      },
+      {
+        id: "tv-phi-55gtv",
+        category: "Televisores",
+        brand: "Philips",
+        name: "Televisor Philips 55\" 4K Google TV",
+        model: "Philips 55\" • 4K Google TV",
+        visualType: "tv",
+        visualSize: "55\" 4K",
+        highlight: "55\" 4K + Google TV",
+        summary: "Televisor Philips de 55 pulgadas 4K con Google TV para disfrutar series, películas y deportes.",
+        specs: [
+          "Pantalla de 55\" Resolución 4K UHD",
+          "Sistema Google TV con funciones inteligentes",
+          "Conectividad HDMI, USB, Wi-Fi y Bluetooth"
+        ],
+        dimensions: "Pantalla 55 pulgadas • 4K Google TV",
+        warranty: "2 años de garantía oficial Philips"
+      },
+
+      // ================= REFRIGERADORAS Y CONGELADORES =================
+      {
+        id: "ref-ind-ri370",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Indurama",
+        name: "Refrigeradora Indurama RI-370 262L No Frost",
+        model: "RI-370 • 262 Litros",
+        visualType: "fridge",
+        visualColor: "#CBD5E1",
+        highlight: "262 Litros • No Frost",
+        summary: "Refrigeradora Indurama RI-370 de 262 litros con enfriamiento No Frost y distribución interior funcional.",
+        specs: [
+          "Capacidad de 262 litros sistema No Frost",
+          "Bandejas resistentes y compartimento para frutas y verduras",
+          "Iluminación interior y control de temperatura"
+        ],
+        dimensions: "Capacidad 262 L • Modelo RI-370",
+        warranty: "3 años en compresor / 1 año en el producto"
+      },
+      {
+        id: "ref-ind-ri405",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Indurama",
+        name: "Refrigeradora Indurama RI-405 300L Croma",
+        model: "RI-405 • 300 Litros",
+        visualType: "fridge",
+        visualColor: "#94A3B8",
+        highlight: "300 Litros • Color Croma",
+        season: "carnaval-semana-santa",
+        offerBadge: "Hogar y Familia",
+        summary: "Refrigeradora Indurama RI-405 de 300 litros en acabado croma con compartimentos prácticos y ahorro energético.",
+        specs: [
+          "Capacidad de 300 litros en acabado Croma",
+          "Bandejas organizadoras y cajón para frutas y verduras",
+          "Control de temperatura e iluminación interior"
+        ],
+        dimensions: "Capacidad 300 L • Color Croma",
+        warranty: "3 años en compresor / 1 año en el producto"
+      },
+      {
+        id: "ref-ind-ri480",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Indurama",
+        name: "Refrigeradora Indurama RI-480 360L No Frost",
+        model: "RI-480 • 360 Litros",
+        visualType: "fridge",
+        visualColor: "#CBD5E1",
+        highlight: "360 Litros • No Frost",
+        summary: "Refrigeradora Indurama RI-480 de 360 litros con sistema No Frost y amplio espacio para el hogar.",
+        specs: [
+          "Capacidad de 360 litros sistema No Frost",
+          "Estantes amplios y balcones en puerta",
+          "Conservación uniforme y ahorro energético"
+        ],
+        dimensions: "Capacidad 360 L • Modelo RI-480",
+        warranty: "3 años en compresor / 1 año en el producto"
+      },
+      {
+        id: "ref-ind-ri760",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Indurama",
+        name: "Refrigeradora Indurama RI-760 428L Acero Inox",
+        model: "RI-760 • 428 Litros",
+        visualType: "fridge",
+        visualColor: "#94A3B8",
+        highlight: "428 Litros • Acero Inoxidable",
+        season: "aniversario",
+        offerBadge: "Aniversario ZP",
+        summary: "Refrigeradora Indurama RI-760 de 428 litros en acabado acero inoxidable con amplia capacidad y distribución interior.",
+        specs: [
+          "Capacidad de 428 litros en acabado Acero Inoxidable",
+          "Amplio espacio interior con bandejas de vidrio templado",
+          "Cajón para frutas y verduras y balcones en puerta",
+          "Diseño elegante para cocinas modernas"
+        ],
+        dimensions: "Capacidad 428 L • Acero Inox",
+        warranty: "3 años en compresor / 1 año en el producto"
+      },
+      {
+        id: "ref-ind-vfv215",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Indurama",
+        name: "Refrigeradora Indurama VFV-215 180L",
+        model: "VFV-215 • 180 Litros",
+        visualType: "fridge",
+        visualColor: "#CBD5E1",
+        highlight: "180 Litros • Modelo VFV-215",
+        summary: "Refrigeradora Indurama VFV-215 de 180 litros compacta y funcional para espacios reducidos o el hogar.",
+        specs: [
+          "Capacidad de 180 litros modelo VFV-215",
+          "Estantes prácticos y compartimento congelador",
+          "Ideal para departamentos o uso cotidiano"
+        ],
+        dimensions: "Capacidad 180 L • Modelo VFV-215",
+        warranty: "3 años en el compresor / 1 año en el producto"
+      },
+      {
+        id: "ref-lg-vs25",
+        category: "Refrigeradoras y Congeladores",
+        brand: "LG",
+        name: "Refrigeradora LG VS25 612L Side by Side",
+        model: "VS25 • 612 Litros",
+        visualType: "fridge-sbs",
+        visualColor: "#94A3B8",
+        highlight: "612 Litros • Side by Side",
+        season: "navidad",
+        offerBadge: "Especial Navidad",
+        summary: "Refrigeradora LG VS25 de 612 litros estilo Side by Side de gran capacidad para el hogar.",
+        specs: [
+          "Gran capacidad total de 612 litros formato Side by Side",
+          "Amplio espacio en refrigerador y congelador",
+          "Enfriamiento uniforme y operación silenciosa"
+        ],
+        dimensions: "Capacidad 612 L • Side by Side",
+        warranty: "10 años en el compresor / 1 año en el producto"
+      },
+      {
+        id: "ref-lg-gs51",
+        category: "Refrigeradoras y Congeladores",
+        brand: "LG",
+        name: "Refrigeradora LG GS51 508L Side by Side",
+        model: "GS51 • 508 Litros",
+        visualType: "fridge-sbs",
+        visualColor: "#94A3B8",
+        highlight: "508 Litros • Side by Side",
+        summary: "Refrigeradora LG GS51 de 508 litros estilo Side by Side con amplio espacio y enfriamiento uniforme.",
+        specs: [
+          "Capacidad total de 508 litros formato Side by Side",
+          "Distribución espaciosa en refrigerador y congelador",
+          "Enfriamiento uniforme y funcionamiento silencioso"
+        ],
+        dimensions: "Capacidad 508 L • Modelo GS51",
+        warranty: "10 años en el compresor / 1 año en el producto"
+      },
+      {
+        id: "ref-lg-vt48",
+        category: "Refrigeradoras y Congeladores",
+        brand: "LG",
+        name: "Refrigeradora LG VT48 491L No Frost",
+        model: "VT48 • 491 Litros",
+        visualType: "fridge",
+        visualColor: "#CBD5E1",
+        highlight: "491 Litros • No Frost",
+        summary: "Refrigeradora LG VT48 de 491 litros con sistema No Frost y gran capacidad de almacenamiento.",
+        specs: [
+          "Capacidad de 491 litros con enfriamiento No Frost",
+          "Amplio congelador superior y compartimentos organizados",
+          "Eficiencia energética y durabilidad"
+        ],
+        dimensions: "Capacidad 491 L • Modelo VT48",
+        warranty: "10 años en el compresor / 1 año en el producto"
+      },
+      {
+        id: "ref-lg-vt38",
+        category: "Refrigeradoras y Congeladores",
+        brand: "LG",
+        name: "Refrigeradora LG VT38 380L No Frost",
+        model: "VT38 • 380 Litros",
+        visualType: "fridge",
+        visualColor: "#CBD5E1",
+        highlight: "380 Litros • No Frost",
+        summary: "Refrigeradora LG VT38 de 380 litros con sistema No Frost para el hogar.",
+        specs: [
+          "Capacidad de 380 litros sistema No Frost",
+          "Estantes prácticos y conservación uniforme",
+          "Diseño funcional para uso diario"
+        ],
+        dimensions: "Capacidad 380 L • Modelo VT38",
+        warranty: "10 años en el compresor / 1 año en el producto"
+      },
+      {
+        id: "ref-hb-421",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Hamilton Beach",
+        name: "Refrigeradora Hamilton Beach HB-R 421L",
+        model: "HB-R 421L • 421 Litros",
+        visualType: "fridge",
+        visualColor: "#CBD5E1",
+        highlight: "421 Litros • Línea HB-R",
+        summary: "Refrigeradora Hamilton Beach HB-R de 421 litros con amplio espacio y diseño práctico.",
+        specs: [
+          "Capacidad de 421 litros línea HB-R",
+          "Compartimentos amplios y estantes resistentes",
+          "Ideal para familias medianas y grandes"
+        ],
+        dimensions: "Capacidad 421 L • HB-R",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "ref-hb-529",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Hamilton Beach",
+        name: "Refrigeradora Hamilton Beach HB-R 529L",
+        model: "HB-R 529L • 529 Litros",
+        visualType: "fridge",
+        visualColor: "#94A3B8",
+        highlight: "529 Litros • Gran Capacidad",
+        summary: "Refrigeradora Hamilton Beach HB-R de 529 litros de gran capacidad para máxima organización.",
+        specs: [
+          "Capacidad generosa de 529 litros línea HB-R",
+          "Amplio espacio de refrigeración y congelación",
+          "Bandejas organizadoras y balcones en puerta"
+        ],
+        dimensions: "Capacidad 529 L • HB-R",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "ref-hb-265",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Hamilton Beach",
+        name: "Refrigeradora Hamilton Beach HB-R 265L",
+        model: "HB-R 265L • 265 Litros",
+        visualType: "fridge",
+        visualColor: "#CBD5E1",
+        highlight: "265 Litros • Línea HB-R",
+        summary: "Refrigeradora Hamilton Beach HB-R de 265 litros de tamaño equilibrado para el hogar.",
+        specs: [
+          "Capacidad de 265 litros línea HB-R",
+          "Distribución práctica de espacios interiores",
+          "Apta para cocinas residenciales"
+        ],
+        dimensions: "Capacidad 265 L • HB-R",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "ref-hb-311",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Hamilton Beach",
+        name: "Refrigeradora Hamilton Beach HB-R 311L",
+        model: "HB-R 311L • 311 Litros",
+        visualType: "fridge",
+        visualColor: "#CBD5E1",
+        highlight: "311 Litros • Línea HB-R",
+        summary: "Refrigeradora Hamilton Beach HB-R de 311 litros con compartimentos funcionales.",
+        specs: [
+          "Capacidad de 311 litros línea HB-R",
+          "Estantes ajustables y cajón para vegetales",
+          "Funcionamiento confiable para uso diario"
+        ],
+        dimensions: "Capacidad 311 L • HB-R",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "ref-hb-217",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Hamilton Beach",
+        name: "Refrigeradora Hamilton Beach HB-R 217L",
+        model: "HB-R 217L • 217 Litros",
+        visualType: "fridge",
+        visualColor: "#CBD5E1",
+        highlight: "217 Litros • Compacta",
+        summary: "Refrigeradora Hamilton Beach HB-R de 217 litros ideal para espacios reducidos o departamentos.",
+        specs: [
+          "Capacidad de 217 litros línea HB-R",
+          "Diseño compacto y práctico",
+          "Espacio organizado para alimentos y bebidas"
+        ],
+        dimensions: "Capacidad 217 L • HB-R",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "ref-hb-133",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Hamilton Beach",
+        name: "Minibar Hamilton Beach HB-E 133L",
+        model: "HB-E 133L • 133 Litros",
+        visualType: "fridge",
+        visualColor: "#E2E8F0",
+        highlight: "133 Litros • Minibar HB-E",
+        summary: "Minibar Hamilton Beach HB-E de 133 litros perfecto para oficina, estudio o habitación.",
+        specs: [
+          "Capacidad de 133 litros formato minibar HB-E",
+          "Tamaño compacto y silencioso",
+          "Compartimentos prácticos para bebidas y snacks"
+        ],
+        dimensions: "Capacidad 133 L • HB-E",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "cong-cont-168",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Continental",
+        name: "Congelador Horizontal Continental 168L",
+        model: "SD-168Q • 168 Litros",
+        visualType: "freezer",
+        visualColor: "#F8FAFC",
+        highlight: "168 Litros • SD-168Q",
+        summary: "Congelador horizontal Continental SD-168Q de 168 litros con conservación térmica eficiente.",
+        specs: [
+          "Capacidad de 168 litros modelo SD-168Q",
+          "Aislamiento térmico para mantener el frío",
+          "Diseño práctico para hogar o negocio"
+        ],
+        dimensions: "Capacidad 168 L • SD-168Q",
+        warranty: "3 años en el compresor / 1 año en el producto"
+      },
+      {
+        id: "cong-cont-210",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Continental",
+        name: "Congelador Horizontal Continental 210L",
+        model: "Continental 210L • Blanco",
+        visualType: "freezer",
+        visualColor: "#F8FAFC",
+        highlight: "210 Litros • Blanco",
+        summary: "Congelador horizontal Continental de 210 litros ideal para conservar alimentos y bebidas.",
+        specs: [
+          "Capacidad de 210 litros en acabado blanco",
+          "Conservación térmica eficiente y tapa abatible",
+          "Apto para uso doméstico o comercial"
+        ],
+        dimensions: "Capacidad 210 L • Blanco",
+        warranty: "3 años en el compresor / 1 año en el producto"
+      },
+      {
+        id: "cong-cont-250",
+        category: "Refrigeradoras y Congeladores",
+        brand: "Continental",
+        name: "Congelador Horizontal Continental 250L",
+        model: "BD-250Q • 250 Litros",
+        visualType: "freezer",
+        visualColor: "#F8FAFC",
+        highlight: "250 Litros • BD-250Q",
+        summary: "Congelador horizontal Continental BD-250Q de 250 litros de amplia capacidad.",
+        specs: [
+          "Capacidad de 250 litros modelo BD-250Q",
+          "Gran espacio interno para congelados",
+          "Estructura robusta para uso continuo"
+        ],
+        dimensions: "Capacidad 250 L • BD-250Q",
+        warranty: "3 años en el compresor / 1 año en el producto"
+      },
+      {
+        id: "cong-rca-150",
+        category: "Refrigeradoras y Congeladores",
+        brand: "RCA",
+        name: "Congelador Horizontal RCA 150 Litros",
+        model: "MF-150 • 150 Litros",
+        visualType: "freezer",
+        visualColor: "#F8FAFC",
+        highlight: "150 Litros • MF-150",
+        summary: "Congelador horizontal RCA MF-150 de 150 litros práctico y funcional.",
+        specs: [
+          "Capacidad de 150 litros modelo MF-150",
+          "Conservación eficiente de alimentos congelados",
+          "Formato compacto y fácil de ubicar"
+        ],
+        dimensions: "Capacidad 150 L • MF-150",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "cong-rca-200",
+        category: "Refrigeradoras y Congeladores",
+        brand: "RCA",
+        name: "Congelador Horizontal RCA 200 Litros",
+        model: "RCA 200 LT • 200 Litros",
+        visualType: "freezer",
+        visualColor: "#F8FAFC",
+        highlight: "200 Litros • Hogar y Negocio",
+        summary: "Congelador horizontal RCA de 200 litros con buena capacidad de almacenamiento.",
+        specs: [
+          "Capacidad de 200 litros",
+          "Aislamiento térmico eficiente",
+          "Apto para almacenamiento familiar o comercial"
+        ],
+        dimensions: "Capacidad 200 L • Blanco",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "cong-rca-300",
+        category: "Refrigeradoras y Congeladores",
+        brand: "RCA",
+        name: "Congelador Horizontal RCA 300 Litros",
+        model: "RCA 300 LT • Uso Hogar o Negocio",
+        visualType: "freezer",
+        visualColor: "#F8FAFC",
+        highlight: "300 L Gran Capacidad • Llave",
+        summary: "Congelador de 300 litros con circulación uniforme de frío, aislamiento térmico reforzado y cierre de seguridad en tapa.",
+        specs: [
+          "Gran capacidad de 300 litros para hogar o comercio",
+          "Aislamiento térmico eficiente para conservar frío",
+          "Cierre de seguridad con llave y canastillas internas",
+          "Control de temperatura regulable"
+        ],
+        dimensions: "Capacidad 300 L • Blanco",
+        warranty: "3 años en el compresor / 1 año en el producto"
+      },
+
+      // ================= CAFETERAS Y LICUADORAS =================
+      {
+        id: "caf-ost-capu",
+        category: "Cafeteras y Licuadoras",
+        brand: "Oster",
+        name: "Cafetera Capuchinera Espresso Oster 15 Bares",
+        model: "Oster Espresso / Capuchino",
+        visualType: "coffee",
+        visualColor: "#334155",
+        highlight: "Bomba 15 Bares + Espumador de Leche",
+        season: "san-valentin",
+        offerBadge: "Regalo Novios",
+        summary: "Prepara espresso, capuchino y latte en casa con bomba italiana de 15 bares, tubo vaporizador y portafiltro doble.",
+        specs: [
+          "Presión de bomba de 15 bares para crema perfecta",
+          "Tubo vaporizador espumador de leche para capuchino/latte",
+          "Portafiltro con filtros para café sencillo o doble",
+          "Incluye cuchara medidora/aplanadora y jarra de vidrio"
+        ],
+        dimensions: "110V / 60Hz • Acero Inox y Negro",
+        warranty: "1 año de garantía oficial Oster"
+      },
+      {
+        id: "caf-ind-12",
+        category: "Cafeteras y Licuadoras",
+        brand: "Indurama",
+        name: "Cafetera Digital Indurama 12 Tazas",
+        model: "CAF-BCI / MCI-CR • 1.5 Litros",
+        visualType: "coffee",
+        visualColor: "#CBD5E1",
+        highlight: "12 Tazas • Pantalla LCD Programable",
+        season: "dia-trabajador",
+        offerBadge: "Para Oficina",
+        summary: "Cafetera en acero inoxidable de 1.5 litros (12 tazas) con sistema antigoteo, filtro metálico y mantenimiento de calor.",
+        specs: [
+          "Capacidad de 12 tazas (1.5 Litros) • 110V / 60Hz",
+          "Acabado en acero inoxidable con jarra de vidrio resistente",
+          "Sistema anti-goteo y mantenimiento de calor por 40 min",
+          "Temporizador programable con pantalla LCD y filtro metálico"
+        ],
+        dimensions: "Capacidad 1.5 L (12 Tazas) • 110V",
+        warranty: "1 año de garantía"
+      },
+      {
+        id: "lic-ost-classic",
+        category: "Cafeteras y Licuadoras",
+        brand: "Oster",
+        name: "Licuadora Oster Classic 3 Velocidades Cromada",
+        model: "Oster Classic • Vaso Boroclass",
+        visualType: "blender",
+        visualColor: "#CBD5E1",
+        highlight: "700W + Acople Metálico All-Metal Drive",
+        season: "navidad",
+        offerBadge: "Regalo Ideal",
+        summary: "La clásica licuadora cromada de alto rendimiento con vaso de vidrio refractario Boroclass y cuchilla picahielo.",
+        specs: [
+          "Motor potente de 700W con 3 velocidades + función Pulso",
+          "Sistema exclusivo de acople metálico All-Metal Drive®",
+          "Vaso de vidrio Boroclass® resistente a choques térmicos",
+          "Cuchilla de acero inoxidable trituradora de hielo"
+        ],
+        dimensions: "Potencia 700W • 110V",
+        warranty: "1 año de garantía oficial Oster"
+      },
+      {
+        id: "lic-ost-rev",
+        category: "Cafeteras y Licuadoras",
+        brand: "Oster",
+        name: "Licuadora Oster Tecnología Reversible 3 Vel.",
+        model: "Oster Reversible • Programas Auto",
+        visualType: "blender",
+        visualColor: "#1E293B",
+        highlight: "Motor Reversible + Programas Automáticos",
+        summary: "Cuchillas que giran en ambos sentidos para evitar atascos, programas automáticos para jugos/smoothies y vaso Boroclass.",
+        specs: [
+          "Tecnología de motor reversible (giro horario y antihorario)",
+          "Programas automáticos: Jugos/Smoothies y Procesador",
+          "3 velocidades manuales + función Pulso",
+          "Cuchilla Ice Crusher extra grande y vaso Boroclass®"
+        ],
+        dimensions: "Potencia 700W+ • 110V",
+        warranty: "1 año de garantía oficial Oster"
+      }
+    ];
+
+    function loadProductsFromStorage() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        }
+      } catch (e) {
+        console.warn("No se pudo leer localStorage:", e);
+      }
+      return JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+    }
+
+    function saveProductsToStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(PRODUCTS));
+      } catch (e) {
+        showToast("Aviso: Espacio de almacenamiento lleno (imagen muy pesada)");
+      }
+    }
+
+    function loadFeaturedSeason() {
+      try {
+        return localStorage.getItem(ACTIVE_SEASON_KEY) || "aniversario";
+      } catch (e) {
+        return "aniversario";
+      }
+    }
+
+    let PRODUCTS = loadProductsFromStorage();
+    let tempUploadedImage = "";
+
+    let state = {
+      category: "Todas",
+      brand: "Todas",
+      seasonFilter: "Todas",
+      activeSeasonTab: loadFeaturedSeason(),
+      search: "",
+      quoteList: []
+    };
+
+    function getSeasonMeta(seasonId) {
+      return SEASONS_CONFIG.find(s => s.id === seasonId) || null;
+    }
+
+    function mapCategoryToVisualType(category) {
+      switch (category) {
+        case "Cocinas": return "stove";
+        case "Encimeras y Campanas": return "cooktop";
+        case "Lavadoras": return "washer-top";
+        case "Secadoras": return "dryer";
+        case "Televisores": return "tv";
+        case "Refrigeradoras y Congeladores": return "fridge";
+        case "Cafeteras y Licuadoras": return "coffee";
+        default: return "dryer";
+      }
+    }
+
+    function getProductVisual(p, isLarge = false) {
+      if (p.imageUrl) {
+        return `<img src="${p.imageUrl}" alt="${p.name}" onerror="this.onerror=null; this.parentElement.innerHTML=getFallbackSVG('${p.visualType || mapCategoryToVisualType(p.category)}')" class="${isLarge ? 'max-h-44' : 'max-h-36'} w-auto object-contain rounded-xl drop-shadow-sm" />`;
+      }
+      return getFallbackSVG(p.visualType || mapCategoryToVisualType(p.category), p.visualColor, p.visualSize);
+    }
+
+    function getFallbackSVG(visualType, visualColor, visualSize) {
+      const accent = "#EBBF36";
+      const navy = "#174378";
+      const body = visualColor || "#CBD5E1";
+      const isDark = ["#1E293B", "#0F172A", "#334155", "#475569"].includes(body);
+      const stroke = "#64748B";
+
+      switch (visualType) {
+        case "dryer":
+          return `
+            <svg viewBox="0 0 160 170" class="w-32 h-36 drop-shadow-md">
+              <rect x="34" y="20" width="92" height="134" rx="8" fill="${body}" stroke="${stroke}" stroke-width="2"/>
+              <line x1="34" y1="48" x2="126" y2="48" stroke="#94A3B8" stroke-width="2"/>
+              <circle cx="80" cy="34" r="6.5" fill="${navy}" stroke="${accent}" stroke-width="1.5"/>
+              <rect x="96" y="29" width="20" height="10" rx="2" fill="#0F172A"/>
+              <circle cx="48" cy="34" r="3" fill="${accent}"/>
+              <circle cx="80" cy="96" r="33" fill="#0F172A" stroke="#64748B" stroke-width="5"/>
+              <circle cx="80" cy="96" r="23" fill="#1E293B" stroke="${accent}" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <path d="M72 90C75 86 75 94 72 98M80 88C83 84 83 94 80 100M88 90C91 86 91 94 88 98" stroke="${accent}" stroke-width="2" stroke-linecap="round" fill="none"/>
+            </svg>`;
+        case "stove":
+          return `
+            <svg viewBox="0 0 160 170" class="w-32 h-36 drop-shadow-md">
+              <rect x="36" y="10" width="88" height="36" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+              <rect x="34" y="46" width="92" height="110" rx="6" fill="${body}" stroke="${stroke}" stroke-width="2"/>
+              <line x1="42" y1="44" x2="118" y2="44" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>
+              <rect x="34" y="48" width="92" height="18" fill="${isDark ? '#0F172A' : '#E2E8F0'}"/>
+              <circle cx="48" cy="57" r="3.5" fill="${accent}"/>
+              <circle cx="62" cy="57" r="3.5" fill="#94A3B8"/>
+              <circle cx="76" cy="57" r="3.5" fill="#94A3B8"/>
+              <circle cx="98" cy="57" r="3.5" fill="#94A3B8"/>
+              <circle cx="112" cy="57" r="3.5" fill="#94A3B8"/>
+              <rect x="44" y="74" width="72" height="62" rx="4" fill="#0F172A" stroke="#475569" stroke-width="2"/>
+              <rect x="48" y="70" width="64" height="4" rx="2" fill="#E2E8F0"/>
+              <line x1="52" y1="105" x2="108" y2="105" stroke="#334155" stroke-width="2"/>
+            </svg>`;
+        case "cooktop":
+          return `
+            <svg viewBox="0 0 180 140" class="w-36 h-32 drop-shadow-md">
+              <polygon points="25,45 155,45 170,105 10,105" fill="#0F172A" stroke="#334155" stroke-width="2.5"/>
+              <ellipse cx="58" cy="66" rx="18" ry="10" fill="none" stroke="#94A3B8" stroke-width="2.5"/>
+              <ellipse cx="122" cy="66" rx="18" ry="10" fill="none" stroke="#94A3B8" stroke-width="2.5"/>
+              <ellipse cx="54" cy="88" rx="20" ry="11" fill="none" stroke="${accent}" stroke-width="2.5"/>
+              <ellipse cx="126" cy="88" rx="20" ry="11" fill="none" stroke="#94A3B8" stroke-width="2.5"/>
+              <circle cx="90" cy="96" r="3" fill="${accent}"/>
+            </svg>`;
+        case "hood":
+          return `
+            <svg viewBox="0 0 180 140" class="w-36 h-32 drop-shadow-md">
+              <rect x="72" y="18" width="36" height="52" fill="#475569"/>
+              <polygon points="20,95 160,95 142,70 38,70" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+              <rect x="18" y="95" width="144" height="12" rx="3" fill="#334155"/>
+              <circle cx="50" cy="101" r="2.5" fill="${accent}"/>
+              <circle cx="130" cy="101" r="2.5" fill="${accent}"/>
+            </svg>`;
+        case "washer-top":
+          return `
+            <svg viewBox="0 0 160 170" class="w-32 h-36 drop-shadow-md">
+              <rect x="36" y="20" width="88" height="134" rx="8" fill="${body}" stroke="${stroke}" stroke-width="2"/>
+              <path d="M36 28C36 23.5 39.5 20 44 20H116C120.5 20 124 23.5 124 28V44H36V28Z" fill="#1E293B"/>
+              <rect x="46" y="27" width="68" height="11" rx="3" fill="#0F172A"/>
+              <circle cx="80" cy="32.5" r="3.5" fill="${accent}"/>
+              <rect x="46" y="48" width="68" height="8" rx="2" fill="#94A3B8" opacity="0.5"/>
+            </svg>`;
+        case "washer-front":
+          return `
+            <svg viewBox="0 0 160 170" class="w-32 h-36 drop-shadow-md">
+              <rect x="34" y="22" width="92" height="132" rx="8" fill="${body}" stroke="${stroke}" stroke-width="2"/>
+              <line x1="34" y1="48" x2="126" y2="48" stroke="#CBD5E1" stroke-width="2"/>
+              <circle cx="80" cy="35" r="6" fill="${navy}"/>
+              <rect x="96" y="30" width="20" height="10" rx="2" fill="#0F172A"/>
+              <circle cx="80" cy="96" r="32" fill="#0F172A" stroke="#94A3B8" stroke-width="5"/>
+              <circle cx="80" cy="96" r="22" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5" opacity="0.7"/>
+            </svg>`;
+        case "tv":
+          return `
+            <svg viewBox="0 0 190 140" class="w-40 h-32 drop-shadow-md">
+              <defs>
+                <linearGradient id="tvGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#174378"/>
+                  <stop offset="55%" stop-color="#0EA5E9"/>
+                  <stop offset="100%" stop-color="#EBBF36"/>
+                </linearGradient>
+              </defs>
+              <rect x="15" y="18" width="160" height="94" rx="4" fill="#0F172A" stroke="#334155" stroke-width="3"/>
+              <rect x="20" y="23" width="150" height="84" fill="url(#tvGrad)"/>
+              <text x="95" y="70" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="900" font-size="22">${visualSize || '4K TV'}</text>
+              <path d="M45 112L35 126M145 112L155 126" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+            </svg>`;
+        case "fridge":
+          return `
+            <svg viewBox="0 0 160 175" class="w-32 h-36 drop-shadow-md">
+              <rect x="42" y="14" width="76" height="148" rx="7" fill="${body}" stroke="${stroke}" stroke-width="2"/>
+              <line x1="42" y1="62" x2="118" y2="62" stroke="${stroke}" stroke-width="2.5"/>
+              <rect x="48" y="30" width="3" height="22" rx="1.5" fill="#64748B"/>
+              <rect x="48" y="72" width="3" height="32" rx="1.5" fill="#64748B"/>
+              <rect x="70" y="76" width="20" height="26" rx="3" fill="#1E293B"/>
+            </svg>`;
+        case "fridge-sbs":
+          return `
+            <svg viewBox="0 0 160 175" class="w-32 h-36 drop-shadow-md">
+              <rect x="32" y="14" width="96" height="148" rx="7" fill="${body}" stroke="${stroke}" stroke-width="2"/>
+              <line x1="80" y1="14" x2="80" y2="162" stroke="${stroke}" stroke-width="2.5"/>
+              <rect x="45" y="54" width="22" height="32" rx="3" fill="#0F172A"/>
+              <rect x="74" y="50" width="2.5" height="45" rx="1" fill="#475569"/>
+              <rect x="83.5" y="50" width="2.5" height="45" rx="1" fill="#475569"/>
+            </svg>`;
+        case "freezer":
+          return `
+            <svg viewBox="0 0 180 145" class="w-36 h-32 drop-shadow-md">
+              <rect x="24" y="34" width="132" height="86" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.5"/>
+              <rect x="22" y="28" width="136" height="10" rx="3" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+              <rect x="78" y="36" width="24" height="6" rx="2" fill="${navy}"/>
+              <circle cx="136" cy="104" r="5" fill="#CBD5E1" stroke="#64748B" stroke-width="1.5"/>
+              <circle cx="42" cy="124" r="4" fill="#334155"/>
+              <circle cx="138" cy="124" r="4" fill="#334155"/>
+            </svg>`;
+        case "coffee":
+          return `
+            <svg viewBox="0 0 160 165" class="w-32 h-36 drop-shadow-md">
+              <rect x="44" y="22" width="72" height="125" rx="8" fill="#1E293B"/>
+              <rect x="48" y="26" width="64" height="34" rx="4" fill="#CBD5E1"/>
+              <rect x="66" y="33" width="28" height="12" rx="2" fill="#0F172A"/>
+              <circle cx="80" cy="108" r="22" fill="#E2E8F0" opacity="0.85"/>
+              <path d="M60 112C60 122 100 122 100 112V124C100 128 60 128 60 124V112Z" fill="#3E2723"/>
+              <path d="M102 96H112V116H102" fill="none" stroke="#0F172A" stroke-width="4"/>
+            </svg>`;
+        case "blender":
+        default:
+          return `
+            <svg viewBox="0 0 160 170" class="w-32 h-36 drop-shadow-md">
+              <polygon points="52,26 108,26 100,96 60,96" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="2"/>
+              <rect x="50" y="20" width="60" height="7" rx="3" fill="#0F172A"/>
+              <path d="M106 38H118V76H102" fill="none" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+              <path d="M56 96H104L114 148H46L56 96Z" fill="${body}" stroke="${stroke}" stroke-width="2"/>
+              <circle cx="80" cy="124" r="9" fill="#0F172A" stroke="${accent}" stroke-width="2"/>
+            </svg>`;
+      }
+    }
+
+    function buildWhatsAppUrl(product) {
+      const seasonMeta = product.season ? getSeasonMeta(product.season) : null;
+      const campaignLine = seasonMeta
+        ? `\n• Promoción: *${product.offerBadge || seasonMeta.shortName}* (${seasonMeta.title})`
+        : "";
+      const msg = `Hola Comercial ZP, vi en su catálogo web (electrodomesticoszp.com) el producto:\n• *${product.name}*\n• Marca: ${product.brand}\n• Categoría: ${product.category}\n• Ref: ${product.model}${campaignLine}\n\n¿Me pueden ayudar con el precio y disponibilidad?`;
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+    }
+
+    // =========================================================
+    // RENDERIZADO DE LA SECCIÓN TEMPORADAS Y MES ANIVERSARIO
+    // =========================================================
+    function renderSeasonsSection() {
+      const tabsContainer = document.getElementById("seasonsTabsContainer");
+      const bannerEl = document.getElementById("seasonSpotlightBanner");
+      const gridEl = document.getElementById("seasonProductsGrid");
+      const headingEl = document.getElementById("seasonProductsHeading");
+      const topPill = document.getElementById("topCampaignPill");
+
+      const activeSeason = getSeasonMeta(state.activeSeasonTab) || SEASONS_CONFIG[0];
+      const featuredSaved = loadFeaturedSeason();
+      const featuredMeta = getSeasonMeta(featuredSaved) || SEASONS_CONFIG[0];
+      if (topPill) {
+        topPill.innerHTML = `<span>${featuredMeta.icon} ${featuredMeta.title}</span>`;
+      }
+
+      // Renderizar pestañas de las 7 festividades / temporadas
+      tabsContainer.innerHTML = SEASONS_CONFIG.map(s => {
+        const isSelected = s.id === activeSeason.id;
+        const count = PRODUCTS.filter(p => p.season === s.id).length;
+        const isAniv = s.id === "aniversario";
+        return `
+          <button 
+            onclick="selectSeasonTab('${s.id}')"
+            class="text-left p-3 rounded-2xl border transition flex flex-col justify-between relative
+            ${isSelected 
+              ? 'bg-czp-blue text-white border-czp-blue shadow-lg ring-2 ring-czp-gold' 
+              : isAniv 
+                ? 'bg-czp-goldLight hover:bg-czp-gold/40 text-czp-blue border-czp-gold' 
+                : 'bg-white hover:bg-slate-50 text-slate-800 border-slate-200'}">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-xl">${s.icon}</span>
+              <span class="px-1.5 py-0.5 rounded-md text-[10px] font-extrabold ${isSelected ? 'bg-czp-gold text-czp-blue' : 'bg-slate-100 text-slate-600'}">
+                ${count} ${count === 1 ? 'oferta' : 'ofertas'}
+              </span>
+            </div>
+            <div class="mt-2">
+              <div class="font-extrabold text-xs leading-tight">${s.shortName}</div>
+              <div class="text-[10px] mt-0.5 ${isSelected ? 'text-czp-gold' : 'text-slate-500'}">${s.monthLabel}</div>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      // Renderizar banner promocional de la temporada seleccionada
+      const isAlreadyFeatured = featuredSaved === activeSeason.id;
+      const seasonWaMsg = `Hola Comercial ZP, me interesan las ofertas de temporada *${activeSeason.title}*. ¿Qué combos y descuentos tienen disponibles?`;
+
+      bannerEl.innerHTML = `
+        <div class="absolute -right-16 -bottom-16 w-72 h-72 rounded-full bg-czp-gold/15 blur-2xl pointer-events-none"></div>
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-8 space-y-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-3 py-1 rounded-full bg-czp-gold text-czp-blue text-xs font-black uppercase tracking-wider">
+                ${activeSeason.icon} ${activeSeason.badge}
+              </span>
+              <span class="px-3 py-1 rounded-full bg-white/15 text-white text-xs font-bold">
+                Vigencia: ${activeSeason.monthLabel}
+              </span>
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-black text-white leading-tight">
+              ${activeSeason.title}
+            </h3>
+            <p class="text-slate-200 text-sm sm:text-base leading-relaxed">
+              ${activeSeason.description}
+            </p>
+            <div class="bg-white/10 border border-white/15 rounded-xl p-3.5 text-xs sm:text-sm text-czp-gold font-bold flex items-start gap-2.5">
+              <span class="text-base shrink-0">🎁</span>
+              <span>Beneficio de campaña: ${activeSeason.benefit}</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 flex flex-col gap-2.5">
+            <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(seasonWaMsg)}" target="_blank" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-sm shadow-lg transition">
+              <span>Consultar Promos ${activeSeason.shortName}</span>
+            </a>
+            <button onclick="setFeaturedSeason('${activeSeason.id}')" class="w-full px-4 py-2.5 rounded-xl border text-xs font-extrabold transition ${isAlreadyFeatured ? 'bg-czp-gold/25 border-czp-gold text-czp-gold' : 'bg-white/10 hover:bg-white/20 border-white/25 text-white'}">
+              ${isAlreadyFeatured ? '★ Campaña Principal Activa en el Sitio' : '☆ Fijar como Campaña Principal del Sitio'}
+            </button>
+          </div>
+        </div>
+      `;
+
+      // Renderizar tarjetas de productos asignados a esta temporada
+      const seasonProducts = PRODUCTS.filter(p => p.season === activeSeason.id);
+      headingEl.textContent = `${activeSeason.icon} Ofertas destacadas para ${activeSeason.title} (${seasonProducts.length})`;
+
+      if (seasonProducts.length === 0) {
+        gridEl.innerHTML = `
+          <div class="col-span-full bg-white rounded-2xl border border-dashed border-slate-300 p-8 text-center">
+            <p class="text-sm font-bold text-slate-700">Aún no hay productos asignados a "${activeSeason.title}"</p>
+            <p class="text-xs text-slate-500 mt-1 mb-4">Haz clic en el botón para agregar un producto nuevo o asignar uno existente a esta festividad.</p>
+            <button onclick="openAdminModalForSeason('${activeSeason.id}')" class="px-4 py-2.5 rounded-xl bg-czp-gold hover:bg-czp-goldDark text-czp-blue font-extrabold text-xs transition">
+              + Asignar oferta a ${activeSeason.shortName}
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      gridEl.innerHTML = seasonProducts.map(p => renderProductCardHTML(p, true)).join("");
+    }
+
+    function selectSeasonTab(seasonId) {
+      state.activeSeasonTab = seasonId;
+      renderSeasonsSection();
+    }
+
+    function setFeaturedSeason(seasonId) {
+      try {
+        localStorage.setItem(ACTIVE_SEASON_KEY, seasonId);
+      } catch (e) {}
+      state.activeSeasonTab = seasonId;
+      renderSeasonsSection();
+      const meta = getSeasonMeta(seasonId);
+      showToast(`★ "${meta.title}" fijada como campaña principal`);
+    }
+
+    function filterCatalogBySelectedSeason() {
+      state.seasonFilter = state.activeSeasonTab;
+      renderProducts();
+      scrollToCatalog();
+    }
+
+    function selectSeasonFilter(val) {
+      state.seasonFilter = val;
+      renderProducts();
+    }
+
+    function openAdminModalForSeason(seasonId) {
+      openAdminModal();
+      document.getElementById("prodSeason").value = seasonId;
+      const meta = getSeasonMeta(seasonId);
+      if (meta) {
+        document.getElementById("prodOfferBadge").value = `Oferta ${meta.shortName}`;
+      }
+    }
+
+    // =========================================================
+    // RENDERIZADO DE TARJETA DE PRODUCTO REUTILIZABLE
+    // =========================================================
+    function renderProductCardHTML(p, isSeasonShowcase = false) {
+      const inQuote = state.quoteList.some(item => item.id === p.id);
+      const seasonMeta = p.season ? getSeasonMeta(p.season) : null;
+      const offerText = p.offerBadge || (seasonMeta ? seasonMeta.shortName : "");
+      const categoryLabel = String(p.category || "General").split(" ")[0];
+
+      return `
+        <article class="bg-white rounded-2xl border ${seasonMeta ? 'border-czp-gold/70' : 'border-slate-200/90'} shadow-xs hover:shadow-xl hover:border-czp-blue/30 transition-all duration-200 flex flex-col overflow-hidden group">
+          <!-- Cabecera visual -->
+          <div class="relative bg-gradient-to-b from-slate-50 to-slate-100/80 p-5 flex items-center justify-center border-b border-slate-100 cursor-pointer min-h-[195px]" onclick="openProductModal('${p.id}')">
+            <div class="absolute top-3 left-3 flex flex-wrap items-center gap-1.5 z-10 pr-14">
+              <span class="px-2.5 py-1 rounded-lg bg-czp-blue text-white text-[11px] font-extrabold uppercase tracking-wider shadow-xs">
+                ${p.brand}
+              </span>
+              ${seasonMeta ? `<span class="px-2 py-0.5 rounded-md bg-czp-gold text-czp-blue text-[10px] font-black uppercase shadow-xs">${seasonMeta.icon} ${offerText}</span>` : (p.isNew ? `<span class="px-2 py-0.5 rounded-md bg-czp-gold text-czp-blue text-[10px] font-black uppercase shadow-xs">Nuevo</span>` : '')}
+            </div>
+
+            <!-- Botones rápidos de edición/eliminación -->
+            <div class="absolute top-3 right-3 flex items-center gap-1 z-10" onclick="event.stopPropagation()">
+              <button onclick="openAdminModal('${p.id}')" class="p-1.5 rounded-lg bg-white/90 hover:bg-czp-blue hover:text-white text-slate-600 border border-slate-200 text-[11px] font-bold shadow-xs transition" title="Editar producto">
+                ✎
+              </button>
+              <button onclick="deleteProduct('${p.id}')" class="p-1.5 rounded-lg bg-white/90 hover:bg-red-600 hover:text-white text-slate-500 border border-slate-200 text-[11px] font-bold shadow-xs transition" title="Eliminar producto">
+                🗑
+              </button>
+            </div>
+
+            <div class="transform group-hover:scale-105 transition-transform duration-300 py-3 flex items-center justify-center">
+              ${getProductVisual(p, false)}
+            </div>
+
+            <span class="absolute bottom-2.5 left-3 right-3 text-center">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-czp-goldLight text-czp-blue border border-czp-gold/50 text-[11px] font-bold truncate max-w-full">
+                ${p.highlight}
+              </span>
+            </span>
+          </div>
+
+          <!-- Contenido tarjeta -->
+          <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-[11px] font-semibold text-slate-400 mb-1">
+                <span class="truncate">${p.model}</span>
+                <span class="text-czp-blue/70 font-bold shrink-0">${categoryLabel}</span>
+              </div>
+              <h3 onclick="openProductModal('${p.id}')" class="font-extrabold text-slate-900 text-base leading-snug hover:text-czp-blue cursor-pointer transition">
+                ${p.name}
+              </h3>
+              <p class="text-xs text-slate-600 mt-2 line-clamp-2 leading-relaxed">
+                ${p.summary}
+              </p>
+            </div>
+
+            <div class="space-y-2 pt-2 border-t border-slate-100">
+              <a href="${buildWhatsAppUrl(p)}" target="_blank" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm shadow-xs transition">
+                <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771z"/></svg>
+                ${isSeasonShowcase ? 'Cotizar Oferta por WhatsApp' : 'Cotizar por WhatsApp'}
+              </a>
+
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="openProductModal('${p.id}')" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-czp-blue hover:text-white text-slate-700 font-bold text-xs transition">
+                  Ficha técnica
+                </button>
+                <button onclick="toggleQuoteItem('${p.id}')" class="px-3 py-2 rounded-xl font-bold text-xs border transition ${inQuote ? 'bg-czp-gold text-czp-blue border-czp-gold' : 'bg-white hover:bg-czp-goldLight text-czp-blue border-slate-200'}">
+                  ${inQuote ? '✓ En mi lista' : '+ Cotizar combo'}
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function getAllBrands() {
+      const set = new Set(BRANDS_LIST);
+      PRODUCTS.forEach(p => { if (p.brand) set.add(p.brand); });
+      return Array.from(set);
+    }
+
+    function updateCategoryCounters() {
+      const cats = ["Cocinas", "Lavadoras", "Secadoras", "Televisores", "Refrigeradoras y Congeladores"];
+      cats.forEach(c => {
+        const el = document.getElementById(`count-${c}`);
+        if (el) {
+          const n = PRODUCTS.filter(p => p.category === c).length;
+          el.textContent = `${n}`;
+        }
+      });
+
+      const empEl = document.getElementById("count-Encimeras y Campanas");
+      if (empEl) {
+        const nEmp = PRODUCTS.filter(p => p.category === "Encimeras y Campanas" || p.category === "Cafeteras y Licuadoras").length;
+        empEl.textContent = `${nEmp}`;
+      }
+
+      const heroBadge = document.getElementById("heroTotalProductsBadge");
+      if (heroBadge) heroBadge.textContent = `${PRODUCTS.length} equipos en catálogo`;
+
+      const isModified = JSON.stringify(PRODUCTS) !== JSON.stringify(DEFAULT_PRODUCTS);
+      document.getElementById("restoreCatalogBtn").classList.toggle("hidden", !isModified);
+
+      const customCount = PRODUCTS.filter(p => p.isCustom).length;
+      const customBadge = document.getElementById("customProductsCounter");
+      if (customCount > 0) {
+        customBadge.textContent = `+${customCount} ${customCount === 1 ? 'agregado' : 'agregados'}`;
+        customBadge.classList.remove("hidden");
+      } else {
+        customBadge.classList.add("hidden");
+      }
+    }
+
+    function renderBrands() {
+      const container = document.getElementById("brandsContainer");
+      const brandSelect = document.getElementById("brandSelect");
+      const seasonSelect = document.getElementById("seasonSelect");
+      const allBrands = getAllBrands();
+
+      container.innerHTML = allBrands.map(brand => {
+        const isActive = state.brand.toLowerCase() === brand.toLowerCase();
+        return `
+          <button 
+            onclick="selectBrand('${brand.replace(/'/g, "\\'")}'); scrollToCatalog()" 
+            class="px-2.5 py-2 rounded-xl border text-xs font-extrabold tracking-wide transition text-center truncate
+            ${isActive 
+              ? 'bg-czp-blue text-czp-gold border-czp-blue shadow-md scale-[1.03]' 
+              : 'bg-slate-50 hover:bg-czp-goldLight text-slate-700 hover:text-czp-blue border-slate-200'}"
+            title="Filtrar por ${brand}">
+            ${brand.toUpperCase()}
+          </button>
+        `;
+      }).join("");
+
+      brandSelect.innerHTML = `<option value="Todas">Todas las marcas (${allBrands.length})</option>` +
+        allBrands.map(b => `<option value="${b}" ${state.brand === b ? 'selected' : ''}>${b}</option>`).join("");
+
+      seasonSelect.innerHTML = `<option value="Todas">Todas las temporadas</option>` +
+        SEASONS_CONFIG.map(s => `<option value="${s.id}" ${state.seasonFilter === s.id ? 'selected' : ''}>${s.icon} ${s.shortName}</option>`).join("");
+    }
+
+    function renderProducts() {
+      updateCategoryCounters();
+      const grid = document.getElementById("productsGrid");
+      const emptyState = document.getElementById("emptyState");
+      const titleEl = document.getElementById("catalogTitle");
+      const subtitleEl = document.getElementById("catalogSubtitle");
+      const resetBtn = document.getElementById("resetFilterBtn");
+      const activeBar = document.getElementById("activeFiltersBar");
+      const pillsContainer = document.getElementById("activeFilterPills");
+
+      const query = state.search.trim().toLowerCase();
+
+      const filtered = PRODUCTS.filter(p => {
+        const matchCat = state.category === "Todas" || p.category === state.category;
+        const matchBrand = state.brand === "Todas" || p.brand.toLowerCase() === state.brand.toLowerCase();
+        const matchSeason = state.seasonFilter === "Todas" || p.season === state.seasonFilter;
+        const seasonMeta = p.season ? getSeasonMeta(p.season) : null;
+        const matchSearch = !query || 
+          p.name.toLowerCase().includes(query) ||
+          p.brand.toLowerCase().includes(query) ||
+          p.model.toLowerCase().includes(query) ||
+          p.category.toLowerCase().includes(query) ||
+          p.highlight.toLowerCase().includes(query) ||
+          p.summary.toLowerCase().includes(query) ||
+          (p.offerBadge && p.offerBadge.toLowerCase().includes(query)) ||
+          (seasonMeta && seasonMeta.title.toLowerCase().includes(query));
+        return matchCat && matchBrand && matchSeason && matchSearch;
+      });
+
+      const hasFilters = state.category !== "Todas" || state.brand !== "Todas" || state.seasonFilter !== "Todas" || query !== "";
+      resetBtn.classList.toggle("hidden", !hasFilters);
+      activeBar.classList.toggle("hidden", !hasFilters);
+      activeBar.classList.toggle("flex", hasFilters);
+
+      let pillsHtml = "";
+      if (state.seasonFilter !== "Todas") {
+        const sMeta = getSeasonMeta(state.seasonFilter);
+        pillsHtml += `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-czp-gold text-czp-blue text-xs font-black">${sMeta ? sMeta.icon + ' ' + sMeta.shortName : state.seasonFilter} <button onclick="selectSeasonFilter('Todas')">×</button></span>`;
+      }
+      if (state.category !== "Todas") {
+        pillsHtml += `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-czp-blue text-white text-xs font-bold">Categoría: ${state.category} <button onclick="selectCategory('Todas')" class="hover:text-czp-gold">×</button></span>`;
+      }
+      if (state.brand !== "Todas") {
+        pillsHtml += `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-czp-goldLight text-czp-blue border border-czp-gold text-xs font-extrabold">Marca: ${state.brand} <button onclick="selectBrand('Todas')">×</button></span>`;
+      }
+      if (query !== "") {
+        pillsHtml += `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-200 text-slate-800 text-xs font-bold">Búsqueda: "${state.search}" <button onclick="clearSearch()">×</button></span>`;
+      }
+      pillsContainer.innerHTML = pillsHtml;
+
+      const activeSeasonObj = state.seasonFilter !== "Todas" ? getSeasonMeta(state.seasonFilter) : null;
+      if (activeSeasonObj) {
+        titleEl.textContent = `Ofertas ${activeSeasonObj.title}`;
+      } else if (state.brand !== "Todas") {
+        titleEl.textContent = `Productos ${state.brand}${state.category !== "Todas" ? ` • ${state.category}` : ''}`;
+      } else if (state.category !== "Todas") {
+        titleEl.textContent = `Sección ${state.category}`;
+      } else {
+        titleEl.textContent = "Catálogo Completo Comercial ZP";
+      }
+
+      subtitleEl.textContent = `Mostrando ${filtered.length} ${filtered.length === 1 ? 'equipo disponible' : 'equipos disponibles'} para cotización inmediata`;
+
+      document.querySelectorAll(".cat-nav-btn").forEach(btn => {
+        const isCurrent = btn.getAttribute("data-cat-nav") === state.category;
+        if (isCurrent) {
+          btn.classList.add("bg-white/20", "font-bold");
+          btn.classList.remove("hover:bg-white/10");
+        } else {
+          btn.classList.remove("bg-white/20", "font-bold");
+          btn.classList.add("hover:bg-white/10");
+        }
+      });
+      document.getElementById("categorySelect").value = state.category;
+      document.getElementById("seasonSelect").value = state.seasonFilter;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        const emptyWa = document.getElementById("emptyWhatsAppBtn");
+        const searchTerm = state.brand !== "Todas" ? state.brand : state.search;
+        emptyWa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`Hola Comercial ZP, busco información sobre productos ${searchTerm} en su catálogo.`)}`;
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      grid.innerHTML = filtered.map(p => renderProductCardHTML(p, false)).join("");
+    }
+
+    function selectCategory(cat) {
+      state.category = cat;
+      renderProducts();
+    }
+
+    function selectBrand(brand) {
+      state.brand = (state.brand === brand) ? "Todas" : brand;
+      renderBrands();
+      renderProducts();
+    }
+
+    function handleSearch(val) {
+      state.search = val;
+      document.getElementById("searchInputDesktop").value = val;
+      document.getElementById("searchInputMobile").value = val;
+      document.getElementById("clearSearchDesktop").classList.toggle("hidden", !val);
+      document.getElementById("clearSearchMobile").classList.toggle("hidden", !val);
+      renderProducts();
+    }
+
+    function clearSearch() {
+      handleSearch("");
+    }
+
+    function resetFilters() {
+      state.category = "Todas";
+      state.brand = "Todas";
+      state.seasonFilter = "Todas";
+      handleSearch("");
+      renderBrands();
+      renderProducts();
+    }
+
+    function scrollToCatalog() {
+      const el = document.getElementById("catalogo");
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+    }
+
+    // =========================================================
+    // GESTOR DE PRODUCTOS Y OFERTAS DE TEMPORADA
+    // =========================================================
+    function openAdminModal(editId = null) {
+      const modal = document.getElementById("adminModal");
+      const titleEl = document.getElementById("adminModalTitle");
+      const form = document.getElementById("productForm");
+      const brandSelect = document.getElementById("prodBrandSelect");
+
+      const allBrands = getAllBrands();
+      brandSelect.innerHTML = allBrands.map(b => `<option value="${b}">${b}</option>`).join("") + `<option value="__CUSTOM__">+ Escribir otra marca...</option>`;
+      document.getElementById("prodCustomBrand").classList.add("hidden");
+      document.getElementById("prodCustomBrand").value = "";
+      clearUploadedImage();
+
+      if (editId) {
+        const p = PRODUCTS.find(item => item.id === editId);
+        if (!p) return;
+        titleEl.textContent = "Editar Electrodoméstico / Oferta";
+        document.getElementById("editProductId").value = p.id;
+        document.getElementById("prodName").value = p.name;
+        document.getElementById("prodModel").value = p.model;
+        document.getElementById("prodCategory").value = p.category;
+        brandSelect.value = allBrands.includes(p.brand) ? p.brand : "__CUSTOM__";
+        if (brandSelect.value === "__CUSTOM__") {
+          document.getElementById("prodCustomBrand").classList.remove("hidden");
+          document.getElementById("prodCustomBrand").value = p.brand;
+        }
+        document.getElementById("prodHighlight").value = p.highlight;
+        document.getElementById("prodSeason").value = p.season || "";
+        document.getElementById("prodOfferBadge").value = p.offerBadge || "";
+        document.getElementById("prodSummary").value = p.summary;
+        document.getElementById("prodSpecs").value = (p.specs || []).join("\n");
+        document.getElementById("prodDimensions").value = p.dimensions;
+        document.getElementById("prodWarranty").value = p.warranty;
+        document.getElementById("prodIsNew").checked = Boolean(p.isNew);
+
+        if (p.imageUrl) {
+          tempUploadedImage = p.imageUrl;
+          document.getElementById("imagePreviewImg").src = p.imageUrl;
+          document.getElementById("imagePreviewBox").classList.remove("hidden");
+          if (p.imageUrl.startsWith("http")) {
+            document.getElementById("prodImageUrl").value = p.imageUrl;
+          }
+        }
+      } else {
+        titleEl.textContent = "Agregar Nuevo Electrodoméstico / Oferta";
+        form.reset();
+        document.getElementById("editProductId").value = "";
+        document.getElementById("prodIsNew").checked = true;
+        if (state.category !== "Todas") {
+          document.getElementById("prodCategory").value = state.category;
+        }
+      }
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeAdminModal() {
+      const modal = document.getElementById("adminModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function toggleCustomBrandInput(val) {
+      const input = document.getElementById("prodCustomBrand");
+      if (val === "__CUSTOM__") {
+        input.classList.remove("hidden");
+        input.required = true;
+        input.focus();
+      } else {
+        input.classList.add("hidden");
+        input.required = false;
+      }
+    }
+
+    function handleImageUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        tempUploadedImage = e.target.result;
+        document.getElementById("prodImageUrl").value = "";
+        document.getElementById("imagePreviewImg").src = tempUploadedImage;
+        document.getElementById("imagePreviewBox").classList.remove("hidden");
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function previewImageUrl(url) {
+      const trimmed = url.trim();
+      if (trimmed) {
+        tempUploadedImage = trimmed;
+        document.getElementById("imagePreviewImg").src = trimmed;
+        document.getElementById("imagePreviewBox").classList.remove("hidden");
+      } else {
+        clearUploadedImage();
+      }
+    }
+
+    function clearUploadedImage() {
+      tempUploadedImage = "";
+      document.getElementById("prodImageFile").value = "";
+      document.getElementById("prodImageUrl").value = "";
+      document.getElementById("imagePreviewImg").src = "";
+      document.getElementById("imagePreviewBox").classList.add("hidden");
+    }
+
+    function saveProductFromForm(e) {
+      e.preventDefault();
+      const editId = document.getElementById("editProductId").value;
+      const name = document.getElementById("prodName").value.trim();
+      const model = document.getElementById("prodModel").value.trim();
+      const category = document.getElementById("prodCategory").value;
+      const brandSel = document.getElementById("prodBrandSelect").value;
+      const brand = brandSel === "__CUSTOM__"
+        ? (document.getElementById("prodCustomBrand").value.trim() || "Comercial ZP")
+        : brandSel;
+      const highlight = document.getElementById("prodHighlight").value.trim();
+      const season = document.getElementById("prodSeason").value || undefined;
+      const offerBadgeRaw = document.getElementById("prodOfferBadge").value.trim();
+      const seasonMeta = season ? getSeasonMeta(season) : null;
+      const offerBadge = season ? (offerBadgeRaw || (seasonMeta ? seasonMeta.shortName : "")) : undefined;
+
+      const summary = document.getElementById("prodSummary").value.trim();
+      const specsRaw = document.getElementById("prodSpecs").value.trim();
+      const specs = specsRaw.split("\n").map(s => s.trim()).filter(Boolean);
+      const dimensions = document.getElementById("prodDimensions").value.trim();
+      const warranty = document.getElementById("prodWarranty").value.trim();
+      const isNew = document.getElementById("prodIsNew").checked;
+
+      if (editId) {
+        const index = PRODUCTS.findIndex(p => p.id === editId);
+        if (index > -1) {
+          PRODUCTS[index] = {
+            ...PRODUCTS[index],
+            name,
+            model,
+            category,
+            brand,
+            highlight,
+            season,
+            offerBadge,
+            summary,
+            specs,
+            dimensions,
+            warranty,
+            isNew,
+            imageUrl: tempUploadedImage || undefined,
+            visualType: mapCategoryToVisualType(category)
+          };
+          showToast(`✓ "${name}" actualizado correctamente`);
+        }
+      } else {
+        const newProduct = {
+          id: "prod-" + Date.now(),
+          name,
+          model,
+          category,
+          brand,
+          highlight,
+          season,
+          offerBadge,
+          summary,
+          specs,
+          dimensions,
+          warranty,
+          isNew,
+          isCustom: true,
+          imageUrl: tempUploadedImage || undefined,
+          visualType: mapCategoryToVisualType(category),
+          visualColor: "#CBD5E1"
+        };
+        PRODUCTS.unshift(newProduct);
+        if (season) {
+          state.activeSeasonTab = season;
+        }
+        state.category = category;
+        state.brand = "Todas";
+        showToast(`✓ "${name}" publicado en el catálogo`);
+      }
+
+      saveProductsToStorage();
+      closeAdminModal();
+      renderSeasonsSection();
+      renderBrands();
+      renderProducts();
+    }
+
+    function deleteProduct(id) {
+      const idx = PRODUCTS.findIndex(p => p.id === id);
+      if (idx === -1) return;
+      const removedName = PRODUCTS[idx].name;
+      PRODUCTS.splice(idx, 1);
+      state.quoteList = state.quoteList.filter(q => q.id !== id);
+      saveProductsToStorage();
+      updateQuoteUI();
+      renderSeasonsSection();
+      renderBrands();
+      renderProducts();
+      showToast(`Producto "${removedName}" eliminado del catálogo`);
+    }
+
+    function confirmRestoreCatalog() {
+      PRODUCTS = JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+      saveProductsToStorage();
+      renderSeasonsSection();
+      resetFilters();
+      showToast("✓ Catálogo oficial original restaurado");
+    }
+
+    // =========================================================
+    // MODAL FICHA TÉCNICA
+    // =========================================================
+    function openProductModal(id) {
+      const p = PRODUCTS.find(item => item.id === id);
+      if (!p) return;
+
+      const seasonMeta = p.season ? getSeasonMeta(p.season) : null;
+      document.getElementById("modalBrandBadge").textContent = p.brand;
+      document.getElementById("modalCategoryBadge").textContent = p.category;
+      const seasonBadge = document.getElementById("modalSeasonBadge");
+      if (seasonMeta) {
+        seasonBadge.textContent = `${seasonMeta.icon} ${p.offerBadge || seasonMeta.shortName}`;
+        seasonBadge.classList.remove("hidden");
+      } else {
+        seasonBadge.classList.add("hidden");
+      }
+
+      document.getElementById("modalIllustration").innerHTML = getProductVisual(p, true);
+      document.getElementById("modalTitle").textContent = p.name;
+      document.getElementById("modalModel").textContent = p.model;
+      document.getElementById("modalSummary").textContent = p.summary;
+      document.getElementById("modalDimensions").textContent = p.dimensions;
+      document.getElementById("modalWarranty").textContent = p.warranty;
+      document.getElementById("modalWhatsappBtn").href = buildWhatsAppUrl(p);
+
+      document.getElementById("modalEditBtn").onclick = () => {
+        closeProductModal();
+        openAdminModal(p.id);
+      };
+
+      document.getElementById("modalSpecsList").innerHTML = (p.specs || []).map(s => `
+        <li class="flex items-start gap-2">
+          <span class="text-czp-blue font-black mt-0.5">•</span>
+          <span>${s}</span>
+        </li>
+      `).join("");
+
+      const addBtn = document.getElementById("modalAddQuoteBtn");
+      const inQuote = state.quoteList.some(item => item.id === p.id);
+      addBtn.textContent = inQuote ? "✓ Agregado a mi lista" : "+ Agregar a mi lista";
+      addBtn.onclick = () => {
+        toggleQuoteItem(p.id);
+        const nowIn = state.quoteList.some(item => item.id === p.id);
+        addBtn.textContent = nowIn ? "✓ Agregado a mi lista" : "+ Agregar a mi lista";
+      };
+
+      const modal = document.getElementById("productModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeProductModal() {
+      const modal = document.getElementById("productModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    // =========================================================
+    // LISTA DE COTIZACIÓN MULTI-PRODUCTO
+    // =========================================================
+    function toggleQuoteItem(id) {
+      const idx = state.quoteList.findIndex(item => item.id === id);
+      if (idx > -1) {
+        state.quoteList.splice(idx, 1);
+      } else {
+        const prod = PRODUCTS.find(p => p.id === id);
+        if (prod) {
+          state.quoteList.push(prod);
+          showToast(`"${prod.name}" agregado a tu cotización`);
+        }
+      }
+      updateQuoteUI();
+      renderSeasonsSection();
+      renderProducts();
+    }
+
+    function clearQuoteList() {
+      state.quoteList = [];
+      updateQuoteUI();
+      renderSeasonsSection();
+      renderProducts();
+    }
+
+    function updateQuoteUI() {
+      const count = state.quoteList.length;
+      document.getElementById("quoteBadge").textContent = count;
+      document.getElementById("drawerTotalCount").textContent = count;
+
+      const container = document.getElementById("quoteListContainer");
+      const sendBtn = document.getElementById("sendMultiQuoteBtn");
+
+      if (count === 0) {
+        container.innerHTML = `
+          <div class="text-center py-12 text-slate-400 space-y-2">
+            <div class="text-4xl">📋</div>
+            <p class="text-sm font-bold text-slate-600">Tu lista de cotización está vacía</p>
+            <p class="text-xs">Haz clic en "+ Cotizar combo" en cualquier producto para armar tu cotización de varios artículos.</p>
+          </div>
+        `;
+        sendBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hola Comercial ZP, quisiera cotizar varios electrodomésticos para mi hogar.")}`;
+        return;
+      }
+
+      container.innerHTML = state.quoteList.map((item, i) => `
+        <div class="flex items-center justify-between gap-3 p-3 bg-slate-50 rounded-xl border border-slate-200">
+          <div>
+            <span class="text-[10px] font-extrabold uppercase text-czp-blue">${item.brand} • ${item.category}</span>
+            <h4 class="text-xs font-bold text-slate-900">${i + 1}. ${item.name}</h4>
+            <span class="text-[11px] text-slate-500">${item.model}</span>
+          </div>
+          <button onclick="toggleQuoteItem('${item.id}')" class="p-1.5 text-slate-400 hover:text-red-600 rounded-lg" title="Quitar">
+            ✕
+          </button>
+        </div>
+      `).join("");
+
+      const lines = state.quoteList.map((item, idx) => {
+        const sMeta = item.season ? getSeasonMeta(item.season) : null;
+        const promoTag = sMeta ? ` [${item.offerBadge || sMeta.shortName}]` : "";
+        return `${idx + 1}. *${item.name}* (${item.brand} - ${item.model})${promoTag}`;
+      }).join("\n");
+      const multiMsg = `Hola Comercial ZP, me gustaría cotizar la siguiente lista de productos de su catálogo web:\n\n${lines}\n\nQuedo atento a su respuesta. ¡Gracias!`;
+      sendBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(multiMsg)}`;
+    }
+
+    function toggleQuoteDrawer() {
+      const drawer = document.getElementById("quoteDrawer");
+      const overlay = document.getElementById("quoteDrawerOverlay");
+      const isClosed = drawer.classList.contains("translate-x-full");
+      if (isClosed) {
+        drawer.classList.remove("translate-x-full");
+        overlay.classList.remove("hidden");
+      } else {
+        drawer.classList.add("translate-x-full");
+        overlay.classList.add("hidden");
+      }
+    }
+
+    function showToast(text) {
+      const toast = document.getElementById("toast");
+      toast.textContent = text;
+      toast.classList.remove("hidden");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add("hidden");
+      }, 2800);
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeProductModal();
+        closeAdminModal();
+        const drawer = document.getElementById("quoteDrawer");
+        if (!drawer.classList.contains("translate-x-full")) toggleQuoteDrawer();
+      }
+    });
+
+    window.addEventListener("DOMContentLoaded", () => {
+      renderSeasonsSection();
+      renderBrands();
+      renderProducts();
+      updateQuoteUI();
+    });
+  </script>
+</body>
+</html>
